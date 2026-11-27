@@ -73,7 +73,7 @@ function supplementaryListeningHTML() {
       return `<article><h3>${esc(item.title)}</h3>
         <p>${esc(book(item.book).title)} · p. ${item.printedPage} absente du PDF fourni</p>
         ${exerciseAudioHTML(track)}
-        <a href="${esc(item.reference)}" target="_blank" rel="noopener">Retrouver l’exercice dans le sommaire Hueber</a></article>`;
+        <a href="${esc(item.reference)}" target="_blank" rel="noopener">Voir la référence de la page chez Hueber</a></article>`;
     }).join('')}</section>`;
 }
 function libraryPage(){const total=data.books.reduce((n,b)=>n+b.pages.length,0);return `<div class="page-heading"><h1>Ma bibliothèque</h1><span class="pill">${data.books.length} supports · ${total} pages</span></div><p class="muted section-intro">Ouvre un support pour retrouver la leçon liée à la page.</p><div class="search-box">${icon('search')}<input id="book-search" placeholder="Rechercher un mot dans les textes disponibles…" aria-label="Rechercher dans les livres"></div><div id="search-results" class="search-results"></div><p class="helper-text">Les manuels scannés se consultent page par page. La recherche comprend aussi le texte reconnu dans les manuels scannés.</p><div class="filters">${['Tous',...levels].map(x=>`<button class="chip ${x==='Tous'?'active':''}" data-filter="${x}">${x===preparationLevel?"Préparation":x}</button>`).join('')}</div><div class="library-grid">${data.books.map(b=>`<article class="book-card" data-level="${b.level}"><div class="book-visual" style="background:${b.level==='A1.2'?'#eff4e7':b.level==='A2.1'?'#edf2f6':'#f3f2e8'}"><img src="${b.pages[0].image}" loading="lazy" alt="Couverture ${esc(b.title)}"></div><div class="eyebrow">${levelLabel(b.level)} · ${{notes:'MES NOTES',coursebook:'LIVRE DE COURS',workbook:'CAHIER D’EXERCICES',test:'ÉVALUATION'}[b.kind]}</div><h3>${esc(b.title)}</h3><p>${b.pages.length} pages · réponses sauvegardées</p><a class="secondary" href="${libraryBookURL(b)}">${b.kind==='test'?'Faire le bilan':'Étudier avec ce support'}</a><a class="book-reference-link" href="#book/${b.id}/1/${b.id==="notes"?"document":"reference"}">Feuilleter le PDF</a></article>`).join('')}</div>${supplementaryListeningHTML()}`}
@@ -100,7 +100,7 @@ function completeLesson(id) {
   const day = state.days[today()] ||= {seconds:0};
   day.lessons = (day.lessons || 0) + 1;
   const next = nextJourneyLesson(current);
-  const assessment = assessments[level];
+  const assessment = book(assessments[level]?.book) ? assessments[level] : null;
   const assessmentPending = assessment?.pages.some((_,index)=>!assessmentProgress(level).pages[index]);
   const lessonsFinished = reviewedGroups.every(chapter=>chapter.level!==level || groupDone(chapter));
   if (lessonsFinished && assessmentPending) {
@@ -142,14 +142,17 @@ function bindMedia() {
   const bounded = l.mediaStart!==undefined || l.mediaEnd!==undefined;
   const range = bounded ? `#t=${start},${end}` : '';
   const poster = l.poster && !range ? `poster="${esc(l.poster)}"` : '';
+  const film = classroomFilmFor(l);
+  const currentFilm = film && l.mediaUrl === '/assets/unterricht/'+film+'/cours.mp4';
   card.innerHTML = `<${tag} id="recording" ${bounded?'':'controls'} preload="metadata" src="${esc(narratedSource(l)+range)}" ${poster}
-    aria-label="Leçon ${esc(reviewedGroup(l).title)}" ${tag==='video'?'playsinline':''}></${tag}>
+    aria-label="Leçon ${esc(reviewedGroup(l).title)}" ${tag==='video'?'playsinline':''}>${currentFilm?classroomFilmTracks(film,narrationLanguage()):''}</${tag}>
     ${bounded ? boundedControls(end-start,tag) : ''}
-    <div class="media-meta"><span>${l.guidedExplanation ? clockLabel(end-start)+' · enregistrement du formateur' :
+    <div class="media-meta"><span>${currentFilm ? clockLabel(end-start)+' · cours animé en allemand' : l.guidedExplanation ? clockLabel(end-start)+' · enregistrement du formateur' :
       l.narratedScenes ? clockLabel(end-start)+(l.narratedParts?' · cours guidé':' · voix générées') : lessonMinutes(l)+' min · voix du prof'}</span><span>Reprise automatique</span></div>`;
   const v = $('#recording');
   v.preservesPitch = true;
   v.playbackRate = Number($('#recording-speed').value);
+  if (currentFilm) bindClassroomFilm(card,v,l);
   bindLessonReading(v,l);
   bindNarratedGuide(v,l);
   if (bounded) bindBoundedControls(card,v,start);
@@ -182,7 +185,8 @@ function bindMedia() {
       button.innerHTML = icon('check')+'Écoute terminée';
     }
     const studio = $('.interactive-lesson');
-    if (studio?.finishLessonPlayback) studio.finishLessonPlayback();
+    if (l.oralPrompt && !progress(l.id).practice) navigate('#lesson/'+l.id+'/practice');
+    else if (studio?.finishLessonPlayback) studio.finishLessonPlayback();
     else if (route.tab!=='exercise' && narratedListening(l)) navigate(narratedExerciseURL(l));
     else advanceCoursePassage(l,v.playbackRate);
   };

@@ -9,6 +9,7 @@ let replacedClips = new Map();
 let continuingPlayback = null;
 
 function loadReviewedGroups(review) {
+  if(data.importedBooksOnly) review=null;
   const byId = new Map(data.lessons.map(l=>[l.id,l]));
   discardedSessions = review?.aliases || {};
   const entries = review?.groups || [];

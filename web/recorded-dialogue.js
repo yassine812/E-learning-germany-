@@ -15,6 +15,7 @@ async function loadRecordedDialogues() {
 }
 
 function recordedDialogueFor(lesson) {
+  if(data?.importedBooksOnly)return null;
   const assignment=recordedDialogues.lessons[lesson.id];
   const scene=recordedDialogues.scenes[assignment?.scene];
   if(!scene)return null;
@@ -23,6 +24,7 @@ function recordedDialogueFor(lesson) {
 }
 
 function addRecordedCourseLessons(course) {
+  if(course.importedBooksOnly)return;
   const chapters=recordedDialogues.supplemental||[];
   course.lessons.push(...chapters.filter(chapter=>!course.lessons.some(lesson=>lesson.id===chapter.id)));
   if(chapters.length&&!course.sessions.some(session=>session.id===chapters[0].session)){

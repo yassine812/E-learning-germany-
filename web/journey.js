@@ -22,7 +22,7 @@ function studyPercent(done, total) {
 
 function levelJourneyPercent(level) {
   const lessons = reviewedGroups.filter(group=>group.level===level);
-  const assessment = assessments[level];
+  const assessment = book(assessments[level]?.book) ? assessments[level] : null;
   const passed = assessment && assessment.pages.every((_,index)=>assessmentProgress(level).pages[index]);
   return studyPercent(lessons.filter(groupDone).length + Number(Boolean(passed)), lessons.length + Number(Boolean(assessment)));
 }
@@ -100,7 +100,7 @@ function journeyStops(level, recordings) {
       symbol:lesson.kind === 'audio' ? 'headphones' : 'play', clip:groupStart(lesson).id,
       exercises:lesson.parts.some(lessonHasExercises)};
   });
-  const assessment = assessments[level];
+  const assessment = book(assessments[level]?.book) ? assessments[level] : null;
   if (assessment) {
     const answered = Object.values(assessmentProgress(level).pages).filter(Boolean).length;
     const complete = answered === assessment.pages.length;

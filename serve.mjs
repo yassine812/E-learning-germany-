@@ -4,6 +4,7 @@ import {createReadStream,existsSync} from 'node:fs';
 import {mkdir,readFile,stat,writeFile} from 'node:fs/promises';
 import {resolve,join,extname,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {homedir} from 'node:os';
 import {handleSession} from './api/session.js';
 import {authConfig,cookieName,sessionUser} from './lib/session.js';
 import {createHandler} from './dictionary.mjs';
@@ -16,7 +17,7 @@ const contentRoot = resolve(process.env.DEUTSCHWEG_CONTENT_DIR ||
 const contentWeb = join(contentRoot,'web');
 process.env.DEUTSCHWEG_CONTENT_DIR = contentRoot;
 const port = Number(process.argv[2] || 8780);
-const userData = join(process.env.LOCALAPPDATA,'Deutschweg');
+const userData = join(process.env.LOCALAPPDATA || process.env.XDG_DATA_HOME || join(homedir(),'.local','share'),'Deutschweg');
 const accountDirectory = join(userData,'illustrated-accounts');
 const localCookie = 'deutschweg-illustrated-session';
 const courseFile = join(contentWeb,'course.json');
@@ -82,7 +83,7 @@ function sessionCookieFromRequest(req) {
 
 function isProtected(path) {
   return path==='/course.json' || path==='/solutions.json' || path.startsWith('/api/') ||
-    path.startsWith('/videos/') || path.startsWith('/posters/') ||
+    path.startsWith('/videos/') || path.startsWith('/posters/') || path.startsWith('/assets/unterricht/cours-') ||
     /^\/assets\/(audio|book-audio|books|text|dictionary|words)\//u.test(path);
 }
 
@@ -146,7 +147,7 @@ async function handle(req,res) {
   const origin='http://'+req.headers.host;
   const url=new URL(req.url,origin);
   const path=decodeURIComponent(url.pathname);
-  if (path.includes('\\') || path.includes('\0') || path.split('/').some(segment=>segment.startsWith('.'))) return res.writeHead(404).end();
+  if (path.includes('//') || path.includes('\\') || path.includes('\0') || path.split('/').some(segment=>segment.startsWith('.'))) return res.writeHead(404).end();
   req.headers.cookie=sessionCookieFromRequest(req);
   if (path==='/api/session') return serveSession(req,res,origin);
   const reviewOrigin = origin.replace(/:8781$/u,':8780');
@@ -169,7 +170,7 @@ async function handle(req,res) {
   }
   if (localFiles.has(path)) return sendFile(req,res,localFiles.get(path));
   if (path.startsWith('/api/')) return json(res,404,{error:'Contenu introuvable.'});
-  if (videos.has(path)||posters.has(path)) return sendFile(req,res,join(contentRoot,path.slice(1)));
+  if (!path.startsWith('/assets/') && (videos.has(path)||posters.has(path))) return sendFile(req,res,join(contentRoot,path.slice(1)));
   const file=resolve(web,path==='/'?'index.html':path.slice(1));
   if (!file.startsWith(web+sep)) return res.writeHead(404).end();
   if(contentWeb!==web&&path.startsWith('/assets/')&&!existsSync(file)){

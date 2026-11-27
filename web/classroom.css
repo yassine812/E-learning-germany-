@@ -511,3 +511,21 @@ button.narration-exercise {width:100%;border:0;text-align:left}
   border-radius: 1rem;
 }
 .library-listening article > a { display: inline-block; margin-top: .75rem; }
+.classroom-film { display: block; width: 100%; aspect-ratio: 16 / 9; background: #183e33; border-radius: 12px; margin-block-end: 1rem; }
+
+.pdf-audio-marker { position: absolute; z-index: 2; width: 5%; height: 2.2%; min-height: 12px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.pdf-audio-marker:is(:hover,:focus-visible) { outline: 2px solid #237267; background: #72dacb33; border-radius: 4px; }
+
+.classroom-caption-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;background:#fff;color:#254239;padding:.65rem .85rem;font-size:.85rem}
+.classroom-caption-controls label{display:inline-flex;align-items:center;gap:.4rem}
+.classroom-caption-controls select{max-width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b6c9bb;border-radius:.4rem;padding:.3rem}
+.classroom-line{width:100%;border-top:1px solid #d5dfd8;padding:.4rem 0}
+.classroom-line p{margin:.3rem 0}
+.classroom-line p[lang=de]{font-weight:650}
+.classroom-line button{margin:.25rem .35rem .15rem 0}
+.classroom-vowels{background:#fff;color:#254239;padding:.5rem .85rem}
+.classroom-steps{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .55rem}
+.classroom-steps a{border-radius:.55rem;color:#315448;padding:.36rem .65rem;text-decoration:none;font-weight:600}
+.classroom-steps a[aria-current],.classroom-steps a:hover{background:#e1eee5;color:#194538}
+.classroom-steps .course-progress{margin-left:auto}
+@media(max-width:500px){.classroom-steps{gap:.2rem}.classroom-steps .course-progress{width:100%;margin:.2rem 0 0}.classroom-steps a{padding:.35rem .5rem}}

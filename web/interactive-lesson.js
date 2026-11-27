@@ -94,7 +94,7 @@ function bindInteractiveLesson(l,media=null) {
   const linked = linksToExercise ? exercises.find(choice=>choice.paper.book===route.bookId &&
     choice.paper.page===route.pdfPage && (!route.task || choice.task.id===route.task)) : null;
   let selected = linked || exercises.find(item=>exerciseKey(item)===saved.interactiveExercise) || exercises[0];
-  const defaultStage=dialogue?1:0;
+  const defaultStage=dialogue&&!classroomFilmFor(l)?1:0;
   const savedStage=Number.isInteger(saved.interactiveStep)?saved.interactiveStep:0;
   let stage=linksToExercise?3:visual&&route.tab==='explain'?0:Math.max(defaultStage,Math.min(3,savedStage));
   let modelIndex=Math.max(0,Math.min(l.interactiveModels.length-1,Number.isInteger(saved.interactiveModel)?saved.interactiveModel:0));
@@ -758,6 +758,9 @@ function bindInteractiveLesson(l,media=null) {
         followPaper(selected.paper.book+':'+selected.paper.page);
       }
       renderExercise();
+    }
+    if(stage===0&&classroomFilmFor(l)){
+      stageBox.insertAdjacentHTML('afterbegin',classroomFilmHTML(classroomFilmFor(l),lang));
     }
     const show=$('[data-tutor-show]',stageBox);
     if(show){paintTutor=makeTutorRig(show);animateTutor();}

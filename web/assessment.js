@@ -275,7 +275,7 @@ function showPDFDetails(bid) {
   $('.document-dialog-body', dialog).innerHTML = `<h2 id="course-document-title">Origine du PDF</h2><dl>
     <dt>Support</dt><dd>${esc(b.title)}</dd>
     <dt>Fichier d’origine</dt><dd>${esc(b.file)}</dd>
-    <dt>Provenance de la copie</dt><dd>${pdfChannels[bid] || 'PDF fourni avec le cours. L’adresse de téléchargement n’est pas disponible.'}</dd>
+    <dt>Provenance de la copie</dt><dd>${esc(b.provenance || pdfChannels[bid] || 'PDF fourni avec le cours. L’adresse de téléchargement n’est pas disponible.')}</dd>
     ${isbn ? `<dt>Édition</dt><dd>Hueber Verlag · ISBN ${isbn}</dd>` : ''}
     </dl>${isbn ? `<div class="action-row"><a class="secondary" href="${bookSeries}" target="_blank" rel="noopener">Collection chez Hueber</a><a href="${editionCatalog}" target="_blank" rel="noopener">Catalogue et ISBN</a></div>` : ''}`;
   dialog.showModal();

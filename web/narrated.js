@@ -51,6 +51,7 @@ function migrateNarratedProgress(parts, chapter) {
 
 function activateNarratedLessons(catalog) {
   narratedRedirects.clear();
+  if (data.importedBooksOnly) return;
   const entries = reviewedGroups.map(group=>catalog?.[group.id]);
   if (!entries.length || entries.some((item,index)=>!reviewedGroups[index].guidedExplanation&&(!item?.video || !(item.duration>0)))) return;
   const lessonById = new Map();

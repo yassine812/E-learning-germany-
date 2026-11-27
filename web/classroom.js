@@ -8,6 +8,20 @@ function classroomLessonHTML(l){
   const level = levelLabel(group.level);
   const prep = group.level===preparationLevel;
   const number = prep ? reviewedGroups.filter(chapter=>chapter.level===preparationLevel).indexOf(group)+1 : group.number;
+  if (route.tab==='listen' && classroomFilmFor(l)) {
+    const page=getPages(l).find(p=>pdfTasks(p).some(t=>t.tracks?.length));
+    if(page){
+      const tasks=pdfTasks(page).filter(t=>t.tracks?.length);
+      return `<div class="classroom-heading"><a class="back" href="#lesson/${l.id}/watch">${icon('back')} Cours</a><h1>${esc(group.title)}</h1></div>
+        ${lessonActivityHTML(l)}<div class="classroom-layout book-classroom"><section class="classroom-document">${readerHTML(l)}</section>
+        <aside class="classroom-coach"><h2>Écouter le manuel</h2>${tasks.map(t=>printedTaskHTML(book(page.book),page,l,t,0)).join('')}
+        <a class="secondary" href="#lesson/${l.id}/practice">Continuer vers l’oral</a></aside></div>`;
+    }
+  }
+  if(route.tab==='practice' && l.oralPrompt){
+    return `<div class="practice-heading"><button class="back" data-tab="watch">${icon('back')} Cours et PDF</button></div>
+      ${lessonActivityHTML(l)}<section class="card"><h1>${esc(group.title)}</h1><lesson-voice-note></lesson-voice-note></section>`;
+  }
   if(route.tab==='practice'){
     if(!quiz||quiz.lesson!==l.id)startQuiz(l.id,false);
     return `<div class="practice-heading"><button class="back" data-tab="watch">${icon('back')} Cours et PDF</button><span>${level}</span></div>
@@ -65,11 +79,40 @@ function classroomBookHTML(bid){
   return `<div class="classroom-heading"><a class="icon-btn" href="${back}" aria-label="Retour">${icon('back')}</a><div><small>${b.level===preparationLevel?'Document de préparation':levelLabel(b.level)+' · Document de référence'}</small><h1 title="${esc(b.title)}">${esc(b.title)}</h1></div><button class="secondary" data-toggle-exercises data-book-answers-toggle ${pdfTasks(activePaper()).length?'':'hidden'}>${icon('book')} Répondre</button></div><div class="classroom-layout book-classroom"><section class="classroom-document">${paper}</section><aside class="classroom-coach"><section class="classroom-answers book-answers" id="classroom-answers" ${pdfTasks(activePaper()).length?'':'hidden'}>${exercisePanelHTML(null)}</section></aside></div>`;
 }
 
+function printedAudioMarkers(bookId, page) {
+  return pdfTasks({...page,book:bookId}).filter(task=>task.audioMarker && task.tracks?.length).map(task=>{
+    const [x,y]=task.audioMarker;
+    const title='Écouter · '+task.section+' · '+task.number;
+    return `<button class="pdf-audio-marker" type="button" data-printed-audio="${esc(task.id)}" title="${esc(title)}" aria-label="${esc(title)}" style="left:${Math.max(0,x-.006)*100}%;top:${Math.max(0,y-.006)*100}%"></button>`;
+  }).join('');
+}
+
+document.addEventListener('click',event=>{
+  const marker=event.target.closest('[data-printed-audio]');
+  if(!marker)return;
+  const paper=activePaper();
+  const task=pdfTasks(paper).find(item=>item.id===marker.dataset.printedAudio);
+  if(!task)return;
+  const answers=$('#classroom-answers');
+  const item=answers?.querySelector('[data-guided-task="'+CSS.escape(task.id)+'"]');
+  if(!item){
+    if(route.page==='lesson')navigate(lessonPageURL(lesson(route.id),paper.book,paper.page,'exercise')+'/'+task.id);
+    return;
+  }
+  answers.hidden=false;
+  if(matchMedia('(max-width: 740px)').matches)document.body.classList.add('answers-open');
+  if(item.tagName==='DETAILS')item.open=true;
+  const audio=$('audio',item);
+  if(!audio)return;
+  audio.play().catch(()=>toast('Appuie sur lecture pour écouter la piste.'));
+  item.scrollIntoView({block:'nearest'});
+});
+
 function fullPDFPageHTML(b,p){
   const linked = route.page === 'book' ? findPageLesson(b.id,p.page) : null;
   const linkedButton = linked ? `<a class="pdf-course-link" href="${lessonPageURL(linked,b.id,p.page)}">${icon('play')} Étudier cette page avec le cours</a>` : '';
 
-  return `<div class="pdf-tools">${linkedButton || '<span>Survole un mot pour le traduire ou l’écouter.</span>'}<form id="pdf-word-search"><input name="word" maxlength="64" aria-label="Un mot à traduire" placeholder="Traduire un mot…"><button aria-label="Traduire ce mot">${icon('search')}</button></form></div><div class="pdf-stage ${paperView()==='page'?'fit-paper':''}" id="pdf-stage"><div class="pdf-paper" id="pdf-paper" data-book="${b.id}" data-page="${p.page}" style="--pdf-zoom:${readerZoom()}"><img class="pdf-page-image" src="${p.image}" alt="${esc(b.title)}, page ${p.printed||p.page}" draggable="false"><div class="pdf-text-layer" id="pdf-text-layer" lang="de" aria-label="Texte sélectionnable de la page"></div><div class="pdf-exercise-focus" id="pdf-exercise-focus" hidden></div></div></div>`;
+  return `<div class="pdf-tools">${linkedButton || '<span>Survole un mot pour le traduire ou l’écouter.</span>'}<form id="pdf-word-search"><input name="word" maxlength="64" aria-label="Un mot à traduire" placeholder="Traduire un mot…"><button aria-label="Traduire ce mot">${icon('search')}</button></form></div><div class="pdf-stage ${paperView()==='page'?'fit-paper':''}" id="pdf-stage"><div class="pdf-paper" id="pdf-paper" data-book="${b.id}" data-page="${p.page}" style="--pdf-zoom:${readerZoom()}"><img class="pdf-page-image" src="${p.image}" alt="${esc(b.title)}, page ${p.printed||p.page}" draggable="false"><div class="pdf-text-layer" id="pdf-text-layer" lang="de" aria-label="Texte sélectionnable de la page"></div><div class="pdf-exercise-focus" id="pdf-exercise-focus" hidden></div>${printedAudioMarkers(b.id,p)}</div></div>`;
 }
 
 function solutionFor(b,t,p=activePaper()){
@@ -124,10 +167,12 @@ function printedTaskHTML(b,p,l,t,index,focused=false) {
       return choices ? choiceAnswerField(fieldKey,part.label,state.answers[fieldKey],choices) :
         answerField(fieldKey,part.label,state.answers[fieldKey],part.open || part.expected.length>90);
     }).join('');
-  } else if (!oral) {
+  } else if (t.writtenResponse) {
+    fields=answerField(key,'Mes réponses dans l’ordre du PDF',state.answers[key],true);
+  } else if (!oral && !t.printOnly) {
     fields = answerField(key, mode==='writing' ? 'Rédige le texte demandé' : 'Réponse à cet exercice',state.answers[key],mode==='writing');
   }
-  const action = oral ? (l ? `<button class="secondary" data-tab="practice">${icon('mic')} S’entraîner à l’oral</button>` : '') :
+  const action = t.printOnly && !correction ? '' : oral ? (l ? `<button class="secondary" data-tab="practice">${icon('mic')} S’entraîner à l’oral</button>` : '') :
     `<button class="primary full" data-check-task="${t.id}">${correction?'Vérifier mes réponses':'Relire ma réponse'}</button>`;
   const tag=focused?'article':'details';
   const heading=focused?'header':'summary';
@@ -137,13 +182,13 @@ function printedTaskHTML(b,p,l,t,index,focused=false) {
     <div class="guided-task-body">
       ${prompt?`<p class="exercise-prompt" ${arabic?'lang="ar" dir="rtl"':''}>${esc(prompt)}</p>`:''}
       ${tracks.map(track=>exerciseAudioHTML(track,l?.narratedScenes?.find(scene=>scene.trackId===track.id)?.trackLabel,focused)).join('')}
-      ${tracks.length?`<p data-listen-first class="listen-before-answer" ${waitForAudio?'':'hidden'}>${narrationLanguage()==='ar'?'اِسْتَمِعْ إِلَى التَّسْجِيلِ أَوَّلًا.':'Écoute la piste jusqu’au bout pour ouvrir les réponses.'}</p>`:''}
+      ${tracks.length?`<p data-listen-first class="listen-before-answer" ${waitForAudio && (fields || action)?'':'hidden'}>${narrationLanguage()==='ar'?'اِسْتَمِعْ إِلَى التَّسْجِيلِ أَوَّلًا.':'Écoute la piste jusqu’au bout pour ouvrir les réponses.'}</p>`:''}
       <div data-listen-response ${waitForAudio?'hidden':''}>
       ${fields}${fields?'<div class="answer-save-message" data-guided-status></div>':''}
-      ${action}<div class="task-feedback" data-task-feedback="${t.id}" aria-live="polite"></div>
+      ${action}${!correction && t.chapterKey ? `<a class="link-button" href="${esc(t.chapterKey)}" target="_blank" rel="noopener">Corrigé Hueber · chapitre ${esc(t.keyChapter)}</a>` : ''}<div class="task-feedback" data-task-feedback="${t.id}" aria-live="polite"></div>
       ${correction?`<details class="answer-reference"><summary>Voir le corrigé</summary>
         <dl>${correction.parts.map(part=>`<dt>${esc(part.label)}</dt><dd lang="de">${esc(part.open?'Réponse personnelle':part.expected)}</dd>`).join('')}</dl>
-        <a href="${esc(correction.source)}" target="_blank" rel="noopener">${esc(correction.sourceName||'Source du corrigé · Hueber')}</a></details>`:''}
+        ${correction.source ? `<a href="${esc(correction.source)}" target="_blank" rel="noopener">${esc(correction.sourceName||'Source du corrigé · Hueber')}</a>` : esc(correction.sourceName||'Corrigé du support') }</details>`:''}
       ${state.answers[key]&&correction?`<details class="old-answer"><summary>Ma réponse précédente</summary><p>${esc(state.answers[key])}</p></details>`:''}
       </div>
       <button class="link-button focus-task-button" data-focus-task="${t.id}">${icon('book')} Voir dans le PDF</button>
@@ -174,7 +219,7 @@ function lessonHasExercises(l) {
 
 function lessonActivities(l) {
   const group = reviewedGroup(l);
-  if(isAgeLesson(l)) {
+  if(isAgeLesson(l) && !classroomFilmFor(l)) {
     const current=progress(ageLessonId);
     const complete=groupDone(group);
     return [{id:'watch',key:'lesson',title:'Cours et dialogue',done:complete||current.watch},
@@ -185,10 +230,11 @@ function lessonActivities(l) {
   const complete = groupDone(group);
   const steps = [{id:'watch',key:'lesson',title:'Leçon',done:saved.every(p=>p?.watch || p?.completed)}];
   const printed = group.parts.some(lessonHasExercises);
+  if (classroomFilmFor(l)) steps.push({id:'practice',key:'exercise',title:'Parler',done:saved.some(p=>p?.practice || p?.completed)});
   if (printed || recordedDialogueFor(l)) {
     steps.push({id:'read',key:'exercise',title:printed?'Exercices PDF':'Exercice de la leçon',done:complete || saved.some(p=>p?.read)});
   }
-  steps.push({id:'practice',key:'exercise',title:'Exercice oral',done:saved.some(p=>p?.practice || p?.completed)});
+  if (!classroomFilmFor(l)) steps.push({id:'practice',key:'exercise',title:'Exercice oral',done:saved.some(p=>p?.practice || p?.completed)});
   return steps;
 }
 
@@ -199,7 +245,7 @@ function nextLessonExercise(l) {
 
 function openNextLessonExercise(l) {
   const next = nextLessonExercise(l);
-  if(isAgeLesson(l)) {
+  if(isAgeLesson(l) && !classroomFilmFor(l)) {
     if(next)navigate('#lesson/'+ageLessonId+(next==='read'?'/exercise':'/practice'));
     return;
   }
@@ -230,6 +276,17 @@ function courseProgressHTML(label, percent) {
 function lessonActivityHTML(l) {
   const steps = lessonActivities(l);
   const percent = studyPercent(steps.filter(step=>step.done).length,steps.length);
+  if (classroomFilmFor(l)) {
+    const pages=getPages(l);
+    const listening=pages.find(page=>pdfTasks(page).some(task=>task.tracks?.length));
+    const exercise=pages.find(page=>pdfTasks(page).length);
+    const links=[['watch','Cours','#lesson/'+l.id+'/watch'],
+      ...(listening?[['listen','Écouter',lessonPageURL(l,listening.book,listening.page,'listen')]]:[]),
+      ['practice','Parler','#lesson/'+l.id+'/practice'],
+      ...(exercise?[['exercise','Exercices',lessonPageURL(l,exercise.book,exercise.page,'exercise')]]:[])];
+    return `<nav class="lesson-activities classroom-steps" aria-label="Étapes de la leçon">${links.map(([tab,title,href])=>
+      `<a href="${esc(href)}" ${(route.tab==='explain'?'watch':route.tab)===tab?'aria-current="step"':''}>${title}</a>`).join('')}${courseProgressHTML('Progression de la leçon',percent)}</nav>`;
+  }
   return `<section class="lesson-activities" aria-label="Activités de la leçon">
     <ul>${steps.map(step=>`<li class="${step.key}-type ${step.done?'done':''}" aria-label="${step.title} · ${step.done?'terminé':'à faire'}">
       ${icon(step.done?'check':step.key==='lesson'?'play':'book')}${step.title}</li>`).join('')}</ul>
@@ -369,7 +426,7 @@ function focusCourseRegion(cue,manual=false) {
     const highlight = document.getElementById('pdf-exercise-focus');
     if (highlight) {
       highlight.hidden = false;
-      highlight.style.cssText = `left:1%;width:98%;top:${top*100}%;height:${(bottom-top)*100}%`;
+      highlight.style.cssText = `left:${(cue.left??.01)*100}%;width:${((cue.right??.99)-(cue.left??.01))*100}%;top:${top*100}%;height:${(bottom-top)*100}%`;
     }
     stage.scrollTo({top:Math.max(0, top * paper.clientHeight - 14), behavior:'smooth'});
   };

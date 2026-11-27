@@ -16,16 +16,8 @@ document.addEventListener('click',e=>{
   if(minus)minus.disabled=state.bookZoom===1;if(plus)plus.disabled=state.bookZoom===3;
 });
 function bookTracksForPage(b,p){
-  const tracks=(data.bookAudio?.[b.id]?.tracks||[]).filter(track=>!track.duplicateOf),printed=p.printed;
-  if(!tracks.length||!Number.isFinite(printed))return [];
-  const kb=b.id.endsWith('-kb'),start=kb?9:6,block=kb?16:24,span=kb?4:6;
-  if(printed<start)return tracks.filter(t=>!t.lesson&&!t.module);
-  const rel=printed-start,group=Math.floor(rel/block),within=rel%block;
-  if(group>3)return [];
-  const offset=b.level==='A1.2'?12:0;
-  if(within<span*3){const unit=group*3+Math.floor(within/span)+1+offset;return tracks.filter(t=>t.lesson===unit);}
-  const units=[1,2,3].map(n=>group*3+n+offset);
-  return tracks.filter(t=>t.module===group+1+(b.level==='A1.2'?4:0)||units.includes(t.lesson)&&/Wiederholung/i.test(t.title));
+  const linked=new Set(pdfTasks({...p,book:b.id}).flatMap(task=>task.tracks || []));
+  return (data.bookAudio?.[b.id]?.tracks || []).filter(track=>linked.has(track.id));
 }
 function bookAudioHTML(b,p,excluded=new Set()){
   const tracks=bookTracksForPage(b,p).filter(t=>!excluded.has(t.id));if(!tracks.length)return '';

@@ -20,7 +20,7 @@ function exerciseAudioHTML(track,label,focused=false){
     <div class="listening-transcript" lang="de" tabindex="0" aria-label="Transcription allemande" hidden></div>`;
   return `<div class="exercise-listen" data-listening-track="${esc(track.id)}">
     <label>${icon('headphones')} ${ar?'التسجيل الأصلي للكتاب':'Piste originale du manuel'}</label>
-    <small>${esc(label || track.title.replace('Lektion','Chapitre'))}</small>
+    <small>${esc(label || track.title.replace('Lektion','Chapitre'))}${track.source ? ` · <a href="${esc(track.source)}" target="_blank" rel="noopener">Hueber</a>` : ''}</small>
     ${focused?`<div class="studio-track-controls">
       <button type="button" class="primary" data-studio-track>${icon('play')} ${ar?'استمع إلى التسجيل':'Écouter la piste'}</button>
       <span data-studio-track-time>${clockLabel(track.duration)}</span></div>
@@ -31,7 +31,8 @@ function exerciseAudioHTML(track,label,focused=false){
 
 function bindExerciseAudio(){
   document.querySelectorAll('.exercise-listen audio').forEach(audio=>{
-    if(audio.dataset.exerciseBound)return;audio.dataset.exerciseBound='true';audio.preservesPitch=true;audio.playbackRate=listeningRate;
+    if(audio.dataset.exerciseBound)return;audio.dataset.exerciseBound='true';audio.preservesPitch=true;audio.playbackRate=data.importedBooksOnly?1:listeningRate;
+    audio.closest('.exercise-listen').querySelector('[data-exercise-speed]').value=String(audio.playbackRate);
     const card=audio.closest('.exercise-listen');
     const toggle=$('[data-studio-track]',card);
     if(toggle){
@@ -98,7 +99,7 @@ function jumpQuietInterval(media, l) {
 
 function currentPDFCue(media, l) {
   if (!l?.pageCues?.length) return null;
-  return l.pageCues.findLast(c => c.time <= media.currentTime + .35) || null;
+  return l.pageCues.findLast(c => c.time <= media.currentTime + (l.oralPrompt ? 0 : .35)) || null;
 }
 
 function syncCoursePage(media) {

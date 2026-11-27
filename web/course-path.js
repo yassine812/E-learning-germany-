@@ -26,8 +26,9 @@ function lessonPageURL(l, bookId, page, tab = 'watch') {
 }
 
 function libraryBookURL(b) {
-  if (b.id === 'notes') return '#path/' + preparationLevel;
   if (b.kind === 'test') return '#assessment/' + b.level;
+  if(data.importedBooksOnly) return '#book/' + b.id + '/1/reference';
+  if (b.id === 'notes') return '#path/' + preparationLevel;
   for (const page of b.pages) {
     const linked = findPageLesson(b.id, page.page);
     if (linked) return lessonPageURL(linked,b.id,page.page);
@@ -41,7 +42,7 @@ function resolveLinkedCourse() {
     route = parseRoute();
     return;
   }
-  if (route.page !== 'book' || route.bookId === 'document' || (route.bookId === 'reference' && route.id !== 'notes')) return;
+  if (route.page !== 'book' || route.bookId === 'document' || (route.bookId === 'reference' && (data.importedBooksOnly || route.id !== 'notes'))) return;
   const source = book(route.id);
   if (!source) return;
   const page = Number(route.tab) || 1;

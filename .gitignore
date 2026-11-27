@@ -8,6 +8,7 @@ __pycache__/
 *.zip
 *.pdf
 *.mp4
+!/web/assets/unterricht/*/cours.mp4
 *.m4a
 .narration-deps/
 narration-models/

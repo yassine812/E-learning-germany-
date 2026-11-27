@@ -110,7 +110,7 @@ function followReadingPage(l, words, index) {
 }
 
 function bindLessonReading(media, l) {
-  if (!l.file || !/^A[12]\.[12]-s\d+$/u.test(l.session)) return;
+  if (!l.narratedWords?.length && (!l.file || !/^A[12]\.[12]-s\d+$/u.test(l.session))) return;
   const reading = lessonReadingWords(l);
   let words = [], highlighted = null, frame = 0;
 

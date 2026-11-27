@@ -26,16 +26,15 @@ function alphabetQuestions(l) {
 
 function startQuiz(id, go = true, topicKey = null) {
   const l = lesson(id);
+  if(l.oralPrompt){
+    if(go)navigate('#lesson/'+id+'/practice');
+    return;
+  }
   const topics = l.topics || [l.topic];
   const saved = progress(id).practicedTopics || {};
   const topic = topics.includes(topicKey) ? topicKey : topics.find(t => !saved[t]) || l.topic;
   const written = (topic === l.topic && l.questions ? l.questions : data.topics[topic].questions)
     .map(question => ({...question, options:question.options ? shuffleOptions(question.options) : null}));
-  const listening = audios[topic];
-  if (listening) {
-    written.push({prompt:listening.question, options:shuffleOptions(listening.options), answer:listening.answer,
-      explanation:'Réécoute le dialogue et ouvre la transcription pour retrouver cette information.', audio:topic});
-  }
   let questions = written;
   if (speechModels[topic]) {
     if (topic === 'alphabet') {
