@@ -1,0 +1,5816 @@
+{
+  "scenes": {
+    "ABC B": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E7_L25_F25_hd.mp4",
+      "url": "https://learngerman.dw.com/de/b-b/l-41641612",
+      "poster": "/assets/dialogue-posters/41641612.webp",
+      "title": "B",
+      "kind": "pronunciation"
+    },
+    "ABC A": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E1_L1_F1_hd.mp4",
+      "url": "https://learngerman.dw.com/de/a-a/l-41579997",
+      "poster": "/assets/dialogue-posters/41579997.webp",
+      "title": "A",
+      "kind": "pronunciation"
+    },
+    "ABC C": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E5_L20_F20_hd.mp4",
+      "url": "https://learngerman.dw.com/de/c-c/l-41616702",
+      "poster": "/assets/dialogue-posters/41616702.webp",
+      "title": "C",
+      "kind": "pronunciation"
+    },
+    "ABC D": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E2_L8_F8_hd.mp4",
+      "url": "https://learngerman.dw.com/de/d-d/l-41593815",
+      "poster": "/assets/dialogue-posters/41593815.webp",
+      "title": "D",
+      "kind": "pronunciation"
+    },
+    "ABC E": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E2_L7_F7_hd.mp4",
+      "url": "https://learngerman.dw.com/de/e-e/l-41593245",
+      "poster": "/assets/dialogue-posters/41593245.webp",
+      "title": "E",
+      "kind": "pronunciation"
+    },
+    "ABC F": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E4_L13_F13_hd.mp4",
+      "url": "https://learngerman.dw.com/de/f-f/l-41598864",
+      "poster": "/assets/dialogue-posters/41598864.webp",
+      "title": "F",
+      "kind": "pronunciation"
+    },
+    "ABC G": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E5_L17_F17_hd.mp4",
+      "url": "https://learngerman.dw.com/de/g-g/l-41609541",
+      "poster": "/assets/dialogue-posters/41609541.webp",
+      "title": "G",
+      "kind": "pronunciation"
+    },
+    "ABC H": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E3_L11_F11_hd.mp4",
+      "url": "https://learngerman.dw.com/de/h-h/l-41597239",
+      "poster": "/assets/dialogue-posters/41597239.webp",
+      "title": "H",
+      "kind": "pronunciation"
+    },
+    "ABC I": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E1_L3_F3_hd.mp4",
+      "url": "https://learngerman.dw.com/de/i-i/l-41582602",
+      "poster": "/assets/dialogue-posters/41582602.webp",
+      "title": "I",
+      "kind": "pronunciation"
+    },
+    "ABC J": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E11_L41_F41_hd.mp4",
+      "url": "https://learngerman.dw.com/de/j-j/l-41669416",
+      "poster": "/assets/dialogue-posters/41669416.webp",
+      "title": "J",
+      "kind": "pronunciation"
+    },
+    "ABC K": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E5_L18_F18_hd.mp4",
+      "url": "https://learngerman.dw.com/de/k-k/l-41611844",
+      "poster": "/assets/dialogue-posters/41611844.webp",
+      "title": "K",
+      "kind": "pronunciation"
+    },
+    "ABC L": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E3_L12_F12_hd.mp4",
+      "url": "https://learngerman.dw.com/de/l-l/l-41597210",
+      "poster": "/assets/dialogue-posters/41597210.webp",
+      "title": "L",
+      "kind": "pronunciation"
+    },
+    "ABC M": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E3_L10_F10_hd.mp4",
+      "url": "https://learngerman.dw.com/de/m-m/l-41597033",
+      "poster": "/assets/dialogue-posters/41597033.webp",
+      "title": "M",
+      "kind": "pronunciation"
+    },
+    "ABC N": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E1_L2_F2_hd.mp4",
+      "url": "https://learngerman.dw.com/de/n-n/l-41581811",
+      "poster": "/assets/dialogue-posters/41581811.webp",
+      "title": "N",
+      "kind": "pronunciation"
+    },
+    "ABC O": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E3_L9_F9_hd.mp4",
+      "url": "https://learngerman.dw.com/de/o-o/l-41595342",
+      "poster": "/assets/dialogue-posters/41595342.webp",
+      "title": "O",
+      "kind": "pronunciation"
+    },
+    "ABC P": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E7_L26_F26_hd.mp4",
+      "url": "https://learngerman.dw.com/de/p-p/l-41643041",
+      "poster": "/assets/dialogue-posters/41643041.webp",
+      "title": "P",
+      "kind": "pronunciation"
+    },
+    "ABC Qu": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E10_L39_F39_hd.mp4",
+      "url": "https://learngerman.dw.com/de/qu-qu/l-41663094",
+      "poster": "/assets/dialogue-posters/41663094.webp",
+      "title": "Qu",
+      "kind": "pronunciation"
+    },
+    "ABC R": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E7_L27_F27_hd.mp4",
+      "url": "https://learngerman.dw.com/de/r-r/l-41645378",
+      "poster": "/assets/dialogue-posters/41645378.webp",
+      "title": "R",
+      "kind": "pronunciation"
+    },
+    "ABC S": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E1_L4_F4_hd.mp4",
+      "url": "https://learngerman.dw.com/de/s-s/l-41584112",
+      "poster": "/assets/dialogue-posters/41584112.webp",
+      "title": "S",
+      "kind": "pronunciation"
+    },
+    "ABC T": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E2_L6_F6_hd.mp4",
+      "url": "https://learngerman.dw.com/de/t-t/l-41593063",
+      "poster": "/assets/dialogue-posters/41593063.webp",
+      "title": "T",
+      "kind": "pronunciation"
+    },
+    "ABC U": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E2_L5_F5_hd.mp4",
+      "url": "https://learngerman.dw.com/de/u-u/l-41586100",
+      "poster": "/assets/dialogue-posters/41586100.webp",
+      "title": "U",
+      "kind": "pronunciation"
+    },
+    "ABC V": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E4_L15_F15_hd.mp4",
+      "url": "https://learngerman.dw.com/de/v-v/l-41599917",
+      "poster": "/assets/dialogue-posters/41599917.webp",
+      "title": "V",
+      "kind": "pronunciation"
+    },
+    "ABC W": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E4_L16_F16_hd.mp4",
+      "url": "https://learngerman.dw.com/de/w-w/l-41602714",
+      "poster": "/assets/dialogue-posters/41602714.webp",
+      "title": "W",
+      "kind": "pronunciation"
+    },
+    "ABC X": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E10_L40_F40_hd.mp4",
+      "url": "https://learngerman.dw.com/de/x-x/l-41664343",
+      "poster": "/assets/dialogue-posters/41664343.webp",
+      "title": "X",
+      "kind": "pronunciation"
+    },
+    "ABC Y": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E10_L37_F37_hd.mp4",
+      "url": "https://learngerman.dw.com/de/y-y/l-41660551",
+      "poster": "/assets/dialogue-posters/41660551.webp",
+      "title": "Y",
+      "kind": "pronunciation"
+    },
+    "ABC Z": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E7_L28_F28_hd.mp4",
+      "url": "https://learngerman.dw.com/de/z-z/l-41643829",
+      "poster": "/assets/dialogue-posters/41643829.webp",
+      "title": "Z",
+      "kind": "pronunciation"
+    },
+    "ABC Ä": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E11_L42_F42_hd.mp4",
+      "url": "https://learngerman.dw.com/de/%C3%A4-%C3%A4/l-41670927",
+      "poster": "/assets/dialogue-posters/41670927.webp",
+      "title": "Ä",
+      "kind": "pronunciation"
+    },
+    "ABC Ö": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E11_L43_F43_hd.mp4",
+      "url": "https://learngerman.dw.com/de/%C3%B6-%C3%B6/l-41673213",
+      "poster": "/assets/dialogue-posters/41673213.webp",
+      "title": "Ö",
+      "kind": "pronunciation"
+    },
+    "ABC Ü": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E11_L44_F44_hd.mp4",
+      "url": "https://learngerman.dw.com/de/%C3%BC-%C3%BC/l-41674556",
+      "poster": "/assets/dialogue-posters/41674556.webp",
+      "title": "Ü",
+      "kind": "pronunciation"
+    },
+    "ABC ß": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E10_L38_F38_hd.mp4",
+      "url": "https://learngerman.dw.com/de/%C3%9F/l-41662662",
+      "poster": "/assets/dialogue-posters/41662662.webp",
+      "title": "ß",
+      "kind": "pronunciation"
+    },
+    "ABC Au": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E8_L29_F29_hd.mp4",
+      "url": "https://learngerman.dw.com/de/au-au/l-41645628",
+      "poster": "/assets/dialogue-posters/41645628.webp",
+      "title": "Au",
+      "kind": "pronunciation"
+    },
+    "ABC Ei": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E8_L31_F31_hd.mp4",
+      "url": "https://learngerman.dw.com/de/ei-ei/l-41653163",
+      "poster": "/assets/dialogue-posters/41653163.webp",
+      "title": "Ei",
+      "kind": "pronunciation"
+    },
+    "ABC ie": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E8_L32_F32_hd.mp4",
+      "url": "https://learngerman.dw.com/de/ie/l-41653859",
+      "poster": "/assets/dialogue-posters/41653859.webp",
+      "title": "ie",
+      "kind": "pronunciation"
+    },
+    "ABC Eu": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E8_L30_F30_hd.mp4",
+      "url": "https://learngerman.dw.com/de/eu-eu/l-41651560",
+      "poster": "/assets/dialogue-posters/41651560.webp",
+      "title": "Eu",
+      "kind": "pronunciation"
+    },
+    "ABC Ch": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E6_L21_F21_hd.mp4",
+      "url": "https://learngerman.dw.com/de/ch-ch/l-41638906",
+      "poster": "/assets/dialogue-posters/41638906.webp",
+      "title": "Ch",
+      "kind": "pronunciation"
+    },
+    "ABC Sch": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E6_L22_F22_hd.mp4",
+      "url": "https://learngerman.dw.com/de/sch-sch/l-41639721",
+      "poster": "/assets/dialogue-posters/41639721.webp",
+      "title": "Sch",
+      "kind": "pronunciation"
+    },
+    "ABC Sp": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E6_L24_F24_hd.mp4",
+      "url": "https://learngerman.dw.com/de/sp-sp/l-41641348",
+      "poster": "/assets/dialogue-posters/41641348.webp",
+      "title": "Sp",
+      "kind": "pronunciation"
+    },
+    "ABC St": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/alphabetisierung/ABC_E6_L23_F23_hd.mp4",
+      "url": "https://learngerman.dw.com/de/st-st/l-41640083",
+      "poster": "/assets/dialogue-posters/41640083.webp",
+      "title": "St",
+      "kind": "pronunciation"
+    },
+    "Von A bis Z": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E0_L4_F4_hd.mp4",
+      "url": "https://learngerman.dw.com/en/von-a-bis-z/l-37256418",
+      "poster": "https://static.dw.com/image/37384596_605.webp",
+      "title": "Von A bis Z"
+    },
+    "Nico hat ein Problem": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E1_L4_F8_hd.mp4",
+      "url": "https://learngerman.dw.com/en/nico-hat-ein-problem/l-37265543",
+      "poster": "https://static.dw.com/image/40993589_605.webp",
+      "title": "Nico hat ein Problem"
+    },
+    "Woher kommst du?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E1_L3_F7_hd.mp4",
+      "url": "https://learngerman.dw.com/en/woher-kommst-du/l-37263828",
+      "poster": "https://static.dw.com/image/37397458_605.webp",
+      "title": "Woher kommst du?"
+    },
+    "Adressen": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E2_L3_F11_hd.mp4",
+      "url": "https://learngerman.dw.com/en/adressen/l-37269671",
+      "poster": "https://static.dw.com/image/37397344_605.webp",
+      "title": "Adressen"
+    },
+    "Was machst du hier?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E3_L1_F13_hd.mp4",
+      "url": "https://learngerman.dw.com/en/was-machst-du-hier/l-37278679",
+      "poster": "https://static.dw.com/image/37397377_605.webp",
+      "title": "Was machst du hier?"
+    },
+    "Andere Länder": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E4_L4_F20_hd.mp4",
+      "url": "https://learngerman.dw.com/en/andere-länder/l-37337244",
+      "poster": "https://static.dw.com/image/41127686_605.webp",
+      "title": "Andere Länder"
+    },
+    "Zahlen von 1 bis 100": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E2_L1_F9_hd.mp4",
+      "url": "https://learngerman.dw.com/en/zahlen-von-1-bis-100/l-37265621",
+      "poster": "https://static.dw.com/image/37397360_605.webp",
+      "title": "Zahlen von 1 bis 100"
+    },
+    "Hallo!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E0_L1_F1_hd.mp4",
+      "url": "https://learngerman.dw.com/en/hallo/l-37250531",
+      "poster": "https://static.dw.com/image/37384538_605.webp",
+      "title": "Hallo!"
+    },
+    "Ich heiße Emma": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E1_L1_F5_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-heiße-emma/l-37262882",
+      "poster": "https://static.dw.com/image/37397264_605.webp",
+      "title": "Ich heiße Emma"
+    },
+    "Wichtige Nummern": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E2_L2_F10_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wichtige-nummern/l-37269501",
+      "poster": "https://static.dw.com/image/37397312_605.webp",
+      "title": "Wichtige Nummern"
+    },
+    "Was ist das?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E5_L1_F21_hd.mp4",
+      "url": "https://learngerman.dw.com/en/was-ist-das/l-37368285",
+      "poster": "https://static.dw.com/image/37405595_605.webp",
+      "title": "Was ist das?"
+    },
+    "Das ist Nico": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E1_L2_F6_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-ist-nico/l-37262923",
+      "poster": "https://static.dw.com/image/37397280_605.webp",
+      "title": "Das ist Nico"
+    },
+    "Auf dem Amt": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E2_L4_F12_hd.mp4",
+      "url": "https://learngerman.dw.com/en/auf-dem-amt/l-37269629",
+      "poster": "https://static.dw.com/image/37397410_605.webp",
+      "title": "Auf dem Amt"
+    },
+    "Kein Problem!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/dwtv_video/flv/nicosweg/A1_E0_L2_F2_neu_AVC_1920x1080.mp4",
+      "url": "https://learngerman.dw.com/en/kein-problem/l-37251054",
+      "poster": "https://static.dw.com/image/37384554_605.webp",
+      "title": "Kein Problem!"
+    },
+    "Tschüss!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E0_L3_F3_hd.mp4",
+      "url": "https://learngerman.dw.com/en/tschüss/l-37251033",
+      "poster": "https://static.dw.com/image/37384580_605.webp",
+      "title": "Tschüss!"
+    },
+    "Emmas Wochenende": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E7_L4_F32_hd.mp4",
+      "url": "https://learngerman.dw.com/en/emmas-wochenende/l-37452629",
+      "poster": "https://static.dw.com/image/37400255_605.webp",
+      "title": "Emmas Wochenende"
+    },
+    "Ich bin Lehrerin": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E9_L1_F37_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-bin-lehrerin/l-37469204",
+      "poster": "https://static.dw.com/image/37397858_605.webp",
+      "title": "Ich bin Lehrerin"
+    },
+    "Mein Beruf": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E9_L2_F38_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mein-beruf/l-37475138",
+      "poster": "https://static.dw.com/image/37397884_605.webp",
+      "title": "Mein Beruf"
+    },
+    "Meine Tante": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E15_L3_F63_hd.mp4",
+      "url": "https://learngerman.dw.com/en/meine-tante/l-37664498",
+      "poster": "https://static.dw.com/image/37396979_806.jpg",
+      "title": "Meine Tante"
+    },
+    "Meine Familie": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E15_L1_F61_hd.mp4",
+      "url": "https://learngerman.dw.com/en/meine-familie/l-37661741",
+      "poster": "https://static.dw.com/image/37396935_806.jpg",
+      "title": "Meine Familie"
+    },
+    "Meine Eltern": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E15_L2_F62_hd.mp4",
+      "url": "https://learngerman.dw.com/en/meine-eltern/l-37664246",
+      "poster": "https://static.dw.com/image/39344868_806.jpg",
+      "title": "Meine Eltern"
+    },
+    "Mein Bruder": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E15_L4_F64_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mein-bruder/l-37664164",
+      "poster": "https://static.dw.com/image/37397041_806.jpg",
+      "title": "Mein Bruder"
+    },
+    "Personen beschreiben": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E2_L2_F10_hd.mp4",
+      "url": "https://learngerman.dw.com/en/personen-beschreiben/l-38182859",
+      "poster": "https://static.dw.com/image/37992385_806.jpg",
+      "title": "Personen beschreiben"
+    },
+    "Familiengeschichten": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E2_L1_F9_hd.mp4",
+      "url": "https://learngerman.dw.com/en/familiengeschichten/l-38180506",
+      "poster": "https://static.dw.com/image/37992312_806.jpg",
+      "title": "Familiengeschichten"
+    },
+    "Sofa, Sessel und Tisch": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E6_L3_F27_hd.mp4",
+      "url": "https://learngerman.dw.com/en/sofa-sessel-und-tisch/l-37438475",
+      "poster": "https://static.dw.com/image/37400069_605.webp",
+      "title": "Sofa, Sessel und Tisch"
+    },
+    "Zahlen bitte!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E3_L4_F16_hd.mp4",
+      "url": "https://learngerman.dw.com/en/zahlen-bitte/l-37280348",
+      "poster": "https://static.dw.com/image/37397490_605.webp",
+      "title": "Zahlen bitte!"
+    },
+    "Ich habe kein …": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E5_L3_F23_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-habe-kein-…/l-37382992",
+      "poster": "https://static.dw.com/image/37400021_605.webp",
+      "title": "Ich habe kein …"
+    },
+    "Mengen und Preise": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E12_L1_F49_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mengen-und-preise/l-37628421",
+      "poster": "https://static.dw.com/image/37397679_806.jpg",
+      "title": "Mengen und Preise"
+    },
+    "Das Auto ist rot": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E5_L4_F24_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-auto-ist-rot/l-37401537",
+      "poster": "https://static.dw.com/image/37400085_605.webp",
+      "title": "Das Auto ist rot"
+    },
+    "Das passt gut!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E14_L3_F59_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-passt-gut/l-37661740",
+      "poster": "https://static.dw.com/image/37396890_806.jpg",
+      "title": "Das passt gut!"
+    },
+    "Mein Lieblingspulli": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E14_L2_F58_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mein-lieblingspulli/l-37656274",
+      "poster": "https://static.dw.com/image/37397025_806.jpg",
+      "title": "Mein Lieblingspulli"
+    },
+    "Das Internet": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E7_L2_F30_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-internet/l-38162325",
+      "poster": "https://static.dw.com/image/37991293_806.jpg",
+      "title": "Das Internet"
+    },
+    "Ist die Stelle noch frei?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E12_L3_F51_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687",
+      "poster": "https://static.dw.com/image/37988270_806.jpg",
+      "title": "Ist die Stelle noch frei?"
+    },
+    "Im Büro": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E10_L4_F44_hd.mp4",
+      "url": "https://learngerman.dw.com/en/im-büro/l-37595501",
+      "poster": "https://static.dw.com/image/37397628_605.webp",
+      "title": "Im Büro"
+    },
+    "Traumberufe": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E9_L4_F40_hd.mp4",
+      "url": "https://learngerman.dw.com/en/traumberufe/l-37477568",
+      "poster": "https://static.dw.com/image/37397933_605.webp",
+      "title": "Traumberufe"
+    },
+    "Wem gehört das?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E5_L2_F22_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wem-gehört-das/l-37372077",
+      "poster": "https://static.dw.com/image/37400037_605.webp",
+      "title": "Wem gehört das?"
+    },
+    "Was macht dir Spaß?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E11_L4_F48_hd.mp4",
+      "url": "https://learngerman.dw.com/en/was-macht-dir-spaß/l-37630630",
+      "poster": "https://static.dw.com/image/37397660_806.jpg",
+      "title": "Was macht dir Spaß?"
+    },
+    "Alltag und Freizeit": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E5_L1_F21_hd.mp4",
+      "url": "https://learngerman.dw.com/en/alltag-und-freizeit/l-38052935",
+      "poster": "https://static.dw.com/image/37991361_806.jpg",
+      "title": "Alltag und Freizeit"
+    },
+    "Bist du fit?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E16_L2_F66_hd.mp4",
+      "url": "https://learngerman.dw.com/en/bist-du-fit/l-37668333",
+      "poster": "https://static.dw.com/image/48250827_806.jpg",
+      "title": "Bist du fit?"
+    },
+    "Mit freundlichen Grüßen": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E7_L3_F31_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mit-freundlichen-grüßen/l-38179728",
+      "poster": "https://static.dw.com/image/37990907_806.jpg",
+      "title": "Mit freundlichen Grüßen"
+    },
+    "Wann spielen wir?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E8_L3_F35_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wann-spielen-wir/l-37468614",
+      "poster": "https://static.dw.com/image/37397842_605.webp",
+      "title": "Wann spielen wir?"
+    },
+    "Wie spät ist es?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E8_L1_F33_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wie-spät-ist-es/l-37453621",
+      "poster": "https://static.dw.com/image/37399924_605.webp",
+      "title": "Wie spät ist es?"
+    },
+    "Hast du morgen Zeit?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E8_L2_F34_hd.mp4",
+      "url": "https://learngerman.dw.com/en/hast-du-morgen-zeit/l-37461035",
+      "poster": "https://static.dw.com/image/37397825_605.webp",
+      "title": "Hast du morgen Zeit?"
+    },
+    "Ich mag (nicht)!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E11_L2_F46_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-mag-nicht/l-37599970",
+      "poster": "https://static.dw.com/image/37397697_605.webp",
+      "title": "Ich mag (nicht)!"
+    },
+    "Wie viel Mehl?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E12_L4_F52_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wie-viel-mehl/l-37647289",
+      "poster": "https://static.dw.com/image/37396868_806.jpg",
+      "title": "Wie viel Mehl?"
+    },
+    "Eine Pizza bitte!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E3_L3_F15_hd.mp4",
+      "url": "https://learngerman.dw.com/en/eine-pizza-bitte/l-37279261",
+      "poster": "https://static.dw.com/image/37397474_605.webp",
+      "title": "Eine Pizza bitte!"
+    },
+    "Lebensmittel": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E11_L1_F45_hd.mp4",
+      "url": "https://learngerman.dw.com/en/lebensmittel/l-37597045",
+      "poster": "https://static.dw.com/image/37397644_605.webp",
+      "title": "Lebensmittel"
+    },
+    "Mit Bus und Bahn": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E10_L3_F43_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mit-bus-und-bahn/l-37595395",
+      "poster": "https://static.dw.com/image/37397548_806.jpg",
+      "title": "Mit Bus und Bahn"
+    },
+    "Bahnreisen": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E4_L3_F19_hd.mp4",
+      "url": "https://learngerman.dw.com/en/bahnreisen/l-38211137",
+      "poster": "https://static.dw.com/image/37991917_806.jpg",
+      "title": "Bahnreisen"
+    },
+    "Unterwegs": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E4_L1_F17_hd.mp4",
+      "url": "https://learngerman.dw.com/en/unterwegs/l-38217733",
+      "poster": "https://static.dw.com/image/37992097_806.jpg",
+      "title": "Unterwegs"
+    },
+    "Tageszeiten": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E7_L2_F30_hd.mp4",
+      "url": "https://learngerman.dw.com/en/tageszeiten/l-37445884",
+      "poster": "https://static.dw.com/image/37400154_605.webp",
+      "title": "Tageszeiten"
+    },
+    "Am Sonntag koche ich": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E7_L3_F31_hd.mp4",
+      "url": "https://learngerman.dw.com/en/am-sonntag-koche-ich/l-37452061",
+      "poster": "https://static.dw.com/image/37400170_605.webp",
+      "title": "Am Sonntag koche ich"
+    },
+    "Der Ausflug": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E13_L3_F55_hd.mp4",
+      "url": "https://learngerman.dw.com/en/der-ausflug/l-37651657",
+      "poster": "https://static.dw.com/image/37396835_806.jpg",
+      "title": "Der Ausflug"
+    },
+    "Wie war dein Urlaub?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E13_L1_F53_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wie-war-dein-urlaub/l-37648534",
+      "poster": "https://static.dw.com/image/37397753_806.jpg",
+      "title": "Wie war dein Urlaub?"
+    },
+    "So feiern wir!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E14_L4_F60_hd.mp4",
+      "url": "https://learngerman.dw.com/en/so-feiern-wir/l-38230985",
+      "poster": "https://static.dw.com/image/37988064_806.jpg",
+      "title": "So feiern wir!"
+    },
+    "Feste und Feiertage": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E14_L1_F57_hd.mp4",
+      "url": "https://learngerman.dw.com/en/feste-und-feiertage/l-38263408",
+      "poster": "https://static.dw.com/image/37988109_806.jpg",
+      "title": "Feste und Feiertage"
+    },
+    "Alte und neue Freunde": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E9_L4_F40_hd.mp4",
+      "url": "https://learngerman.dw.com/en/alte-und-neue-freunde/l-38219715",
+      "poster": "https://static.dw.com/image/37990951_806.jpg",
+      "title": "Alte und neue Freunde"
+    },
+    "Ich war schon in Berlin": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E4_L1_F17_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-war-schon-in-berlin/l-37325550",
+      "poster": "https://static.dw.com/image/37397426_605.webp",
+      "title": "Ich war schon in Berlin"
+    },
+    "An der Ampel links": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E10_L2_F42_hd.mp4",
+      "url": "https://learngerman.dw.com/en/an-der-ampel-links/l-37595076",
+      "poster": "https://static.dw.com/image/37397769_806.jpg",
+      "title": "An der Ampel links"
+    },
+    "Leben in Deutschland": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E18_L2_F74_hd.mp4",
+      "url": "https://learngerman.dw.com/en/leben-in-deutschland/l-37777069",
+      "poster": "https://static.dw.com/image/37397231_806.jpg",
+      "title": "Leben in Deutschland"
+    },
+    "Meine Wohnung": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E6_L2_F26_hd.mp4",
+      "url": "https://learngerman.dw.com/en/meine-wohnung/l-37425763",
+      "poster": "https://static.dw.com/image/37400053_605.webp",
+      "title": "Meine Wohnung"
+    },
+    "Unser Haus": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E6_L4_F28_hd.mp4",
+      "url": "https://learngerman.dw.com/en/unser-haus/l-37439097",
+      "poster": "https://static.dw.com/image/37400117_605.webp",
+      "title": "Unser Haus"
+    },
+    "Auf Wohnungssuche": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E10_L2_F42_hd.mp4",
+      "url": "https://learngerman.dw.com/en/auf-wohnungssuche/l-38215057",
+      "poster": "https://static.dw.com/image/37990892_806.jpg",
+      "title": "Auf Wohnungssuche"
+    },
+    "Anders als ihr": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E3_L4_F16_hd.mp4",
+      "url": "https://learngerman.dw.com/en/anders-als-ihr/l-38189274",
+      "poster": "https://static.dw.com/image/37992326_806.jpg",
+      "title": "Anders als ihr"
+    },
+    "Der Umzug": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E10_L3_F43_hd.mp4",
+      "url": "https://learngerman.dw.com/en/der-umzug/l-38219321",
+      "poster": "https://static.dw.com/image/37990794_806.jpg",
+      "title": "Der Umzug"
+    },
+    "Nachbarschaft": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E3_L2_F14_hd.mp4",
+      "url": "https://learngerman.dw.com/en/nachbarschaft/l-38179300",
+      "poster": "https://static.dw.com/image/37992371_806.jpg",
+      "title": "Nachbarschaft"
+    },
+    "Wo ist der Aufzug?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E9_L3_F39_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wo-ist-der-aufzug/l-37476734",
+      "poster": "https://static.dw.com/image/37397917_605.webp",
+      "title": "Wo ist der Aufzug?"
+    },
+    "Im Hotel": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E4_L2_F18_hd.mp4",
+      "url": "https://learngerman.dw.com/en/im-hotel/l-38211535",
+      "poster": "https://static.dw.com/image/37992203_806.jpg",
+      "title": "Im Hotel"
+    },
+    "Zu spät!?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E8_L4_F36_hd.mp4",
+      "url": "https://learngerman.dw.com/en/zu-spät/l-37460778",
+      "poster": "https://static.dw.com/image/37397900_605.webp",
+      "title": "Zu spät!?"
+    },
+    "Ich träume von …": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E18_L4_F76_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ich-träume-von-…/l-37783730",
+      "poster": "https://static.dw.com/image/37397328_806.jpg",
+      "title": "Ich träume von …"
+    },
+    "Berufswahl": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E12_L1_F49_hd.mp4",
+      "url": "https://learngerman.dw.com/en/berufswahl/l-38215363",
+      "poster": "https://static.dw.com/image/37988327_806.jpg",
+      "title": "Berufswahl"
+    },
+    "Pläne machen": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E0_L3_F3_hd.mp4",
+      "url": "https://learngerman.dw.com/en/pläne-machen/l-38046791",
+      "poster": "https://static.dw.com/image/37992517_806.jpg",
+      "title": "Pläne machen"
+    },
+    "Nehmen Sie …": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E17_L4_F72_hd.mp4",
+      "url": "https://learngerman.dw.com/en/nehmen-sie-…/l-37782214",
+      "poster": "https://static.dw.com/image/37397142_806.jpg",
+      "title": "Nehmen Sie …"
+    },
+    "Geht es dir gut?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E17_L1_F69_hd.mp4",
+      "url": "https://learngerman.dw.com/en/geht-es-dir-gut/l-37778457",
+      "poster": "https://static.dw.com/image/37397126_806.jpg",
+      "title": "Geht es dir gut?"
+    },
+    "Beim Arzt": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E17_L2_F70_hd.mp4",
+      "url": "https://learngerman.dw.com/en/beim-arzt/l-37778169",
+      "poster": "https://static.dw.com/image/37397209_806.jpg",
+      "title": "Beim Arzt"
+    },
+    "Herzlichen Glückwunsch!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E15_L1_F61_hd.mp4",
+      "url": "https://learngerman.dw.com/en/herzlichen-glückwunsch/l-38260975",
+      "poster": "https://static.dw.com/image/37988081_806.jpg",
+      "title": "Herzlichen Glückwunsch!"
+    },
+    "Wohngemeinschaft": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E3_L1_F13_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wohngemeinschaft/l-38162937",
+      "poster": "https://static.dw.com/image/37992229_806.jpg",
+      "title": "Wohngemeinschaft"
+    },
+    "Haushaltsarbeit": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E11_L3_F47_hd.mp4",
+      "url": "https://learngerman.dw.com/en/haushaltsarbeit/l-37631238",
+      "poster": "https://static.dw.com/image/37397009_806.jpg",
+      "title": "Haushaltsarbeit"
+    },
+    "Der Ticketautomat": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E4_L4_F20_hd.mp4",
+      "url": "https://learngerman.dw.com/en/der-ticketautomat/l-38214793",
+      "poster": "https://static.dw.com/image/38144149_806.jpg",
+      "title": "Der Ticketautomat"
+    },
+    "Mein Traumpartner": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E9_L3_F39_hd.mp4",
+      "url": "https://learngerman.dw.com/en/mein-traumpartner/l-38218883",
+      "poster": "https://static.dw.com/image/37990877_806.jpg",
+      "title": "Mein Traumpartner"
+    },
+    "Damals": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E11_L4_F48_hd.mp4",
+      "url": "https://learngerman.dw.com/en/damals/l-38214756",
+      "poster": "https://static.dw.com/image/37988299_806.jpg",
+      "title": "Damals"
+    },
+    "Das meinen Sie nicht ernst!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E5_L4_F24_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-meinen-sie-nicht-ernst/l-38188723",
+      "poster": "https://static.dw.com/image/37991969_806.jpg",
+      "title": "Das meinen Sie nicht ernst!"
+    },
+    "Kinder": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E3_L3_F15_hd.mp4",
+      "url": "https://learngerman.dw.com/en/kinder/l-38185831",
+      "poster": "https://static.dw.com/image/37992297_806.jpg",
+      "title": "Kinder"
+    },
+    "Wie wird das Wetter?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E13_L4_F56_hd.mp4",
+      "url": "https://learngerman.dw.com/en/wie-wird-das-wetter/l-37653197",
+      "poster": "https://static.dw.com/image/37396851_806.jpg",
+      "title": "Wie wird das Wetter?"
+    },
+    "Jahreszeiten": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E13_L2_F54_hd.mp4",
+      "url": "https://learngerman.dw.com/en/jahreszeiten/l-37651758",
+      "poster": "https://static.dw.com/image/37397788_806.jpg",
+      "title": "Jahreszeiten"
+    },
+    "Lieblingsfeste": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E15_L4_F64_hd.mp4",
+      "url": "https://learngerman.dw.com/en/lieblingsfeste/l-38262458",
+      "poster": "https://static.dw.com/image/37988014_806.jpg",
+      "title": "Lieblingsfeste"
+    },
+    "Passende Geschenke": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E15_L2_F62_hd.mp4",
+      "url": "https://learngerman.dw.com/en/passende-geschenke/l-38265710",
+      "poster": "https://static.dw.com/image/37988036_806.jpg",
+      "title": "Passende Geschenke"
+    },
+    "Ein Jahr – viele Feste": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E14_L2_F58_hd.mp4",
+      "url": "https://learngerman.dw.com/en/ein-jahr-viele-feste/l-38240712",
+      "poster": "https://static.dw.com/image/37988095_806.jpg",
+      "title": "Ein Jahr – viele Feste"
+    },
+    "Das Leben heute und damals": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E11_L1_F45_hd.mp4",
+      "url": "https://learngerman.dw.com/en/das-leben-heute-und-damals/l-38215128",
+      "poster": "https://static.dw.com/image/37990808_806.jpg",
+      "title": "Das Leben heute und damals"
+    },
+    "Der Film war toll!": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E16_L2_F66_hd.mp4",
+      "url": "https://learngerman.dw.com/en/der-film-war-toll/l-38263639",
+      "poster": "https://static.dw.com/image/37987986_806.jpg",
+      "title": "Der Film war toll!"
+    },
+    "Im Filmstudio": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E16_L3_F67_hd.mp4",
+      "url": "https://learngerman.dw.com/en/im-filmstudio/l-38270486",
+      "poster": "https://static.dw.com/image/37987972_806.jpg",
+      "title": "Im Filmstudio"
+    },
+    "Eine Stadtbesichtigung": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E13_L2_F54_hd.mp4",
+      "url": "https://learngerman.dw.com/en/eine-stadtbesichtigung/l-38232941",
+      "poster": "https://static.dw.com/image/37988187_806.jpg",
+      "title": "Eine Stadtbesichtigung"
+    },
+    "Sonst noch etwas?": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A1_E12_L3_F51_hd.mp4",
+      "url": "https://learngerman.dw.com/en/sonst-noch-etwas/l-37646611",
+      "poster": "https://static.dw.com/image/37397731_806.jpg",
+      "title": "Sonst noch etwas?"
+    },
+    "Reklamation": {
+      "source": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/A2_E7_L4_F32_hd.mp4",
+      "url": "https://learngerman.dw.com/en/reklamation/l-38166784",
+      "poster": "https://static.dw.com/image/37991169_806.jpg",
+      "title": "Reklamation"
+    }
+  },
+  "lessons": {
+    "A1.1-s1-l01": {
+      "scene": "ABC A",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 163.8,
+      "page": "notes:1",
+      "playlist": [
+        "ABC A",
+        "ABC B",
+        "ABC C",
+        "ABC D",
+        "ABC E",
+        "ABC F",
+        "ABC G"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l04": {
+      "scene": "ABC H",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 1716.2,
+      "page": "notes:1",
+      "playlist": [
+        "ABC H",
+        "ABC I",
+        "ABC J",
+        "ABC K",
+        "ABC L",
+        "ABC M"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l05": {
+      "scene": "ABC N",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 2143.01,
+      "page": "notes:2",
+      "playlist": [
+        "ABC N",
+        "ABC O",
+        "ABC P",
+        "ABC Qu"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l06": {
+      "scene": "ABC R",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 2592.45,
+      "page": "notes:2",
+      "playlist": [
+        "ABC R",
+        "ABC S",
+        "ABC T",
+        "ABC U"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l08": {
+      "scene": "ABC V",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 3542.2,
+      "page": "notes:2",
+      "playlist": [
+        "ABC V",
+        "ABC W",
+        "ABC X",
+        "ABC Y",
+        "ABC Z",
+        "ABC Ä",
+        "ABC Ö",
+        "ABC Ü",
+        "ABC ß"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l12": {
+      "scene": "ABC Au",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 5427.44,
+      "page": "notes:3",
+      "playlist": [
+        "ABC Au",
+        "ABC Ei",
+        "ABC ie",
+        "ABC Eu"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l14": {
+      "scene": "ABC Sch",
+      "fr": "Choisis une lettre ou un son. Écoute les deux personnes, puis répète-le avec un mot du PDF.",
+      "ar": "اختر حرفًا أو صوتًا. استمع إلى المتحدّثين، ثم كرّره مع كلمة من الصفحة.",
+      "recording": "A1.1-s1",
+      "recordingStart": 6353.74,
+      "page": "notes:3",
+      "playlist": [
+        "ABC Sch",
+        "ABC Sp",
+        "ABC St",
+        "ABC Ch"
+      ],
+      "start": 7.0
+    },
+    "A1.1-s1-l20": {
+      "scene": "Von A bis Z",
+      "fr": "Observe les personnes qui parlent. Répète le son ou le mot du cours, puis essaie de l’épeler.",
+      "ar": "راقب المتحدثين. كرّر الصوت أو الكلمة من الدرس، ثم حاول تهجئتها.",
+      "recording": "A1.1-s1",
+      "recordingStart": 10282.66,
+      "page": "notes:1",
+      "start": 20.9,
+      "end": 38.4
+    },
+    "prep-pronoms-intro": {
+      "scene": "Nico hat ein Problem",
+      "fr": "Repère qui parle de soi et qui parle d’une autre personne. Écoute les pronoms qui changent.",
+      "ar": "لاحظ من يتحدث عن نفسه ومن يتحدث عن شخص آخر. استمع إلى الضمائر التي تتغيّر.",
+      "recording": "A1.1-s2",
+      "recordingStart": 177.92,
+      "page": "notes:4",
+      "start": 17.9,
+      "end": 32.95
+    },
+    "A1.1-s2-l08": {
+      "scene": "Ich heiße Emma",
+      "fr": "Écoute comment Nico demande le prénom, puis comment Lisa répond.",
+      "ar": "استمع إلى طريقة سؤال نيكو عن الاسم، ثم إلى إجابة ليزا.",
+      "recording": "A1.1-s2",
+      "recordingStart": 3820.49,
+      "page": "notes:5",
+      "start": 17.76,
+      "end": 31
+    },
+    "A1.1-s2-l10": {
+      "scene": "Adressen",
+      "fr": "Repère la question sur le domicile et la façon de répondre avec une ville ou une adresse.",
+      "ar": "انتبه إلى السؤال عن مكان السكن وطريقة الإجابة باسم المدينة أو العنوان.",
+      "recording": "A1.1-s2",
+      "recordingStart": 4906.96,
+      "page": "notes:6"
+    },
+    "A1.1-s2-l11": {
+      "scene": "Was machst du hier?",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s2",
+      "recordingStart": 5305.5,
+      "page": "notes:6",
+      "start": 53.03,
+      "end": 56.48
+    },
+    "A1.1-s2-l13": {
+      "scene": "Andere Länder",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s2",
+      "recordingStart": 6107.97,
+      "page": "notes:7",
+      "start": 43.65,
+      "end": 62.21
+    },
+    "A1.1-s2-l15": {
+      "scene": "Zahlen von 1 bis 100",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s2",
+      "recordingStart": 7078.36,
+      "page": "notes:6",
+      "start": 29.95,
+      "end": 57.25
+    },
+    "A1.1-s2-l17": {
+      "scene": "Nico hat ein Problem",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s2",
+      "recordingStart": 8979.13,
+      "page": "notes:8",
+      "start": 26.95,
+      "end": 41.15
+    },
+    "prep-salutations-1": {
+      "scene": "Hallo!",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5101.83,
+      "page": "notes:10",
+      "start": 36.6,
+      "end": 53.15
+    },
+    "prep-pays-1": {
+      "scene": "Andere Länder",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5592.67,
+      "page": "notes:12",
+      "start": 61.65,
+      "end": 84.0
+    },
+    "prep-phrases": {
+      "scene": "Was machst du hier?",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5955.32,
+      "page": "notes:16",
+      "start": 30.25,
+      "end": 39.85
+    },
+    "prep-questions": {
+      "scene": "Ich heiße Emma",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5955.32,
+      "page": "notes:18",
+      "start": 16.4,
+      "end": 25.8
+    },
+    "prep-vocabulaire": {
+      "scene": "Wichtige Nummern",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5955.32,
+      "page": "notes:21",
+      "start": 60.85,
+      "end": 72.2
+    },
+    "prep-pluriel-premiers-exemples": {
+      "scene": "Was ist das?",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 1983.45,
+      "page": "notes:25",
+      "start": 20.05,
+      "end": 28.3
+    },
+    "A1.1-s3-l01": {
+      "scene": "Das ist Nico",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s3",
+      "recordingStart": 69.1,
+      "page": "notes:8",
+      "start": 19.85,
+      "end": 31.8
+    },
+    "A1.1-s3-l04": {
+      "scene": "Ich heiße Emma",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s3",
+      "recordingStart": 1748.7,
+      "page": "a11-kb:9",
+      "start": 22.9,
+      "end": 32.95
+    },
+    "A1.1-s3-l07": {
+      "scene": "Woher kommst du?",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s3",
+      "recordingStart": 3298.2,
+      "page": "a11-kb:10",
+      "start": 9.45,
+      "end": 26.8
+    },
+    "A1.1-s3-l11": {
+      "scene": "Auf dem Amt",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s3",
+      "recordingStart": 5359.65,
+      "page": "a11-kb:10"
+    },
+    "A1.1-s3-l14": {
+      "scene": "Kein Problem!",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s3",
+      "recordingStart": 6808.15,
+      "page": "a11-kb:11"
+    },
+    "A1.1-s3-l17": {
+      "scene": "Von A bis Z",
+      "fr": "Observe les personnes qui parlent. Répète le son ou le mot du cours, puis essaie de l’épeler.",
+      "ar": "راقب المتحدثين. كرّر الصوت أو الكلمة من الدرس، ثم حاول تهجئتها.",
+      "recording": "A1.1-s3",
+      "recordingStart": 9389.92,
+      "page": "a11-kb:12",
+      "start": 51.95,
+      "end": 66.5
+    },
+    "A1.1-s3-l18": {
+      "scene": "Tschüss!",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s3",
+      "recordingStart": 9903.88,
+      "page": "a11-kb:12"
+    },
+    "A1.1-s4-l01": {
+      "scene": "Andere Länder",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 54.1,
+      "page": "a11-ab:15",
+      "start": 16.06,
+      "end": 30.9
+    },
+    "A1.1-s4-l08": {
+      "scene": "Woher kommst du?",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s4",
+      "recordingStart": 3536.31,
+      "page": "a11-ab:10",
+      "start": 30.65,
+      "end": 45.6
+    },
+    "A1.1-s4-l10": {
+      "scene": "Nico hat ein Problem",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s4",
+      "recordingStart": 4648.75,
+      "page": "notes:9",
+      "start": 43.95,
+      "end": 59.25
+    },
+    "A1.1-s4-l13": {
+      "scene": "Woher kommst du?",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 5955.32,
+      "page": "notes:15",
+      "start": 45.6,
+      "end": 60.35
+    },
+    "A1.1-s4-l14": {
+      "scene": "Ich heiße Emma",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 7242.71,
+      "page": "a11-ab:12",
+      "start": 30.85,
+      "end": 44.35
+    },
+    "A1.1-s4-l17": {
+      "scene": "Emmas Wochenende",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s4",
+      "recordingStart": 8757.72,
+      "page": "a11-kb:13"
+    },
+    "A1.1-s4-l19": {
+      "scene": "Wichtige Nummern",
+      "fr": "Repère la façon dont la personne salue, pose une question ou se présente.",
+      "ar": "انتبه إلى طريقة إلقاء التحية أو طرح السؤال أو التعريف بالنفس.",
+      "recording": "A1.1-s4",
+      "recordingStart": 9790.95,
+      "page": "a11-kb:14",
+      "start": 65.3,
+      "end": 82.5
+    },
+    "A1.1-s5-l01": {
+      "scene": "Ich bin Lehrerin",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 105.22,
+      "page": "a11-ab:16",
+      "start": 20.8,
+      "end": 35.65
+    },
+    "A1.1-s5-l04": {
+      "scene": "Ich bin Lehrerin",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 1983.45,
+      "page": "notes:25",
+      "start": 29.42,
+      "end": 36.0
+    },
+    "A1.1-s5-l06": {
+      "scene": "Mein Beruf",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 2751.52,
+      "page": "a11-kb:14",
+      "start": 23.55,
+      "end": 43.05
+    },
+    "A1.1-s5-l12": {
+      "scene": "Meine Tante",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 5713.94,
+      "page": "a11-kb:15"
+    },
+    "A1.1-s5-l19": {
+      "scene": "Das ist Nico",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s5",
+      "recordingStart": 9782.5,
+      "page": "a11-kb:16",
+      "start": 19.6,
+      "end": 25.45
+    },
+    "A1.1-s6-l01": {
+      "scene": "Zahlen von 1 bis 100",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 54.12,
+      "page": "a11-kb:4",
+      "start": 10.95,
+      "end": 31.25
+    },
+    "A1.1-s6-l04": {
+      "scene": "Meine Familie",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 1494.91,
+      "page": "a11-kb:17",
+      "start": 21.9,
+      "end": 50.7
+    },
+    "A1.1-s6-l07": {
+      "scene": "Meine Eltern",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 2909.72,
+      "page": "a11-ab:25"
+    },
+    "A1.1-s6-l10": {
+      "scene": "Meine Familie",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 4582.4,
+      "page": "a11-ab:21",
+      "start": 40.8,
+      "end": 56.8
+    },
+    "A1.1-s6-l13": {
+      "scene": "Mein Bruder",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 6205.37,
+      "page": "a11-kb:19",
+      "start": 10.1,
+      "end": 23.0
+    },
+    "A1.1-s6-l16": {
+      "scene": "Personen beschreiben",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s6",
+      "recordingStart": 8000.32,
+      "page": "a11-kb:21",
+      "start": 88.9,
+      "end": 107.7
+    },
+    "A1.1-s7-l01": {
+      "scene": "Das ist Nico",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s7",
+      "recordingStart": 91.36,
+      "page": "a11-ab:25",
+      "start": 19.05,
+      "end": 28.3
+    },
+    "A1.1-s7-l06": {
+      "scene": "Familiengeschichten",
+      "fr": "Repère les mots qui désignent un métier et la façon d’en parler.",
+      "ar": "انتبه إلى أسماء المهن وطريقة الحديث عنها.",
+      "recording": "A1.1-s7",
+      "recordingStart": 3571.38,
+      "page": "a11-ab:16",
+      "start": 31.9,
+      "end": 47.0
+    },
+    "A1.1-s7-l08": {
+      "scene": "Mein Bruder",
+      "fr": "Repère comment les personnages présentent une personne ou parlent de leur famille.",
+      "ar": "انتبه إلى طريقة التعريف بشخص أو الحديث عن العائلة.",
+      "recording": "A1.1-s7",
+      "recordingStart": 4510.11,
+      "page": "a11-ab:20",
+      "start": 25.95,
+      "end": 39.05
+    },
+    "A1.1-s7-l13": {
+      "scene": "Sofa, Sessel und Tisch",
+      "fr": "Écoute comment ils décrivent un objet ou parlent de son prix.",
+      "ar": "انتبه إلى طريقة وصف شيء أو الحديث عن سعره.",
+      "recording": "A1.1-s7",
+      "recordingStart": 6796.6,
+      "page": "a11-kb:25",
+      "start": 19.9,
+      "end": 34.05
+    },
+    "A1.1-s7-l16": {
+      "scene": "Zahlen bitte!",
+      "fr": "Écoute comment ils décrivent un objet ou parlent de son prix.",
+      "ar": "انتبه إلى طريقة وصف شيء أو الحديث عن سعره.",
+      "recording": "A1.1-s7",
+      "recordingStart": 9298.99,
+      "page": "a11-kb:26",
+      "start": 10.55,
+      "end": 25.4
+    },
+    "A1.1-s7-l19": {
+      "scene": "Ich habe kein …",
+      "fr": "Écoute comment ils décrivent un objet ou parlent de son prix.",
+      "ar": "انتبه إلى طريقة وصف شيء أو الحديث عن سعره.",
+      "recording": "A1.1-s7",
+      "recordingStart": 10911.93,
+      "page": "a11-kb:28",
+      "start": 31.15,
+      "end": 48.0
+    },
+    "A1.1-s8-l01": {
+      "scene": "Ich bin Lehrerin",
+      "fr": "Écoute le groupe de mots qui accompagne le nom. Essaie de le retenir en entier.",
+      "ar": "استمع إلى الكلمات التي ترافق الاسم وحاول حفظها معًا.",
+      "recording": "A1.1-s8",
+      "recordingStart": 122.03,
+      "page": "a11-ab:14",
+      "start": 40.1,
+      "end": 50.8
+    },
+    "A1.1-s8-l02": {
+      "scene": "Mengen und Preise",
+      "fr": "Écoute comment ils décrivent un objet ou parlent de son prix.",
+      "ar": "انتبه إلى طريقة وصف شيء أو الحديث عن سعره.",
+      "recording": "A1.1-s8",
+      "recordingStart": 1390.53,
+      "page": "a11-kb:27",
+      "start": 77.8,
+      "end": 89.95
+    },
+    "A1.1-s8-l05": {
+      "scene": "Zahlen bitte!",
+      "fr": "Écoute comment ils décrivent un objet ou parlent de son prix.",
+      "ar": "انتبه إلى طريقة وصف شيء أو الحديث عن سعره.",
+      "recording": "A1.1-s8",
+      "recordingStart": 2836.03,
+      "page": "a11-kb:27",
+      "start": 54.8,
+      "end": 62.77
+    },
+    "A1.1-s8-l10": {
+      "scene": "Sofa, Sessel und Tisch",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.1-s8",
+      "recordingStart": 5182.86,
+      "page": "a11-kb:29",
+      "start": 24.85,
+      "end": 33.95
+    },
+    "A1.1-s8-l13": {
+      "scene": "Das Auto ist rot",
+      "fr": "Écoute le groupe de mots qui accompagne le nom. Essaie de le retenir en entier.",
+      "ar": "استمع إلى الكلمات التي ترافق الاسم وحاول حفظها معًا.",
+      "recording": "A1.1-s8",
+      "recordingStart": 6747.86,
+      "page": "a11-kb:30"
+    },
+    "A1.1-s8-l15": {
+      "scene": "Das passt gut!",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.1-s8",
+      "recordingStart": 8152.36,
+      "page": "a11-kb:30",
+      "start": 34.75,
+      "end": 46.25
+    },
+    "A1.1-s9-l01": {
+      "scene": "Was ist das?",
+      "fr": "Repère le mot pour les lunettes et comment la personne indique à qui elles appartiennent.",
+      "ar": "انتبه إلى كلمة النظارات وإلى طريقة الإشارة إلى صاحبها.",
+      "recording": "A1.1-s9",
+      "recordingStart": 152.75,
+      "page": "a11-kb:31",
+      "start": 15.52,
+      "end": 22.6
+    },
+    "A1.1-s9-l04": {
+      "scene": "Was ist das?",
+      "fr": "Repère le mot pour les lunettes et comment la personne indique à qui elles appartiennent.",
+      "ar": "انتبه إلى كلمة النظارات وإلى طريقة الإشارة إلى صاحبها.",
+      "recording": "A1.1-s9",
+      "recordingStart": 1497.3,
+      "page": "a11-kb:31",
+      "start": 19.0,
+      "end": 28.1
+    },
+    "A1.1-s9-l07": {
+      "scene": "Ich habe kein …",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.1-s9",
+      "recordingStart": 2975.49,
+      "page": "a11-kb:29",
+      "start": 50.1,
+      "end": 69.35
+    },
+    "A1.1-s9-l10": {
+      "scene": "Was ist das?",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.1-s9",
+      "recordingStart": 4278.55,
+      "page": "a11-kb:31",
+      "start": 43.9,
+      "end": 52.9
+    },
+    "A1.1-s9-l13": {
+      "scene": "Das Internet",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.1-s9",
+      "recordingStart": 5666.82,
+      "page": "a11-kb:31"
+    },
+    "A1.1-s9-l16": {
+      "scene": "Ist die Stelle noch frei?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s9",
+      "recordingStart": 7792.83,
+      "page": "a11-kb:32",
+      "start": 43.3,
+      "end": 64.65
+    },
+    "A1.1-s10-l01": {
+      "scene": "Wichtige Nummern",
+      "fr": "Écoute la question et repère comment l’autre personne répond.",
+      "ar": "استمع إلى السؤال وانتبه إلى طريقة الإجابة.",
+      "recording": "A1.1-s10",
+      "recordingStart": 254.41,
+      "page": "a11-kb:32",
+      "start": 72.8,
+      "end": 89.0
+    },
+    "A1.1-s10-l03": {
+      "scene": "Im Büro",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 1864.32,
+      "page": "a11-kb:33",
+      "start": 10.45,
+      "end": 21.5
+    },
+    "A1.1-s10-l07": {
+      "scene": "Traumberufe",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 4035.76,
+      "page": "a11-ab:34",
+      "start": 66.8,
+      "end": 86.85
+    },
+    "A1.1-s10-l10": {
+      "scene": "Im Büro",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 5631.98,
+      "page": "a11-ab:34",
+      "start": 13.0,
+      "end": 29.8
+    },
+    "A1.1-s10-l14": {
+      "scene": "Ist die Stelle noch frei?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 7633.85,
+      "page": "a11-kb:34",
+      "start": 28.95,
+      "end": 48.15
+    },
+    "A1.1-s10-l16": {
+      "scene": "Was ist das?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 8699.21,
+      "page": "a11-ab:48",
+      "start": 39.65,
+      "end": 52.25
+    },
+    "A1.1-s10-l19": {
+      "scene": "Wem gehört das?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s10",
+      "recordingStart": 10280.52,
+      "page": "a11-kb:35"
+    },
+    "A1.1-s11-l01": {
+      "scene": "Ist die Stelle noch frei?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s11",
+      "recordingStart": 283.21,
+      "page": "a11-ab:45",
+      "start": 65.85,
+      "end": 80.15
+    },
+    "A1.1-s11-l04": {
+      "scene": "Im Büro",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s11",
+      "recordingStart": 2552.94,
+      "page": "a11-ab:44",
+      "start": 12.0,
+      "end": 31.5
+    },
+    "A1.1-s11-l10": {
+      "scene": "Ist die Stelle noch frei?",
+      "fr": "Repère la formule utilisée pour demander quelque chose au travail.",
+      "ar": "انتبه إلى الصيغة المستخدمة لطلب شيء في العمل.",
+      "recording": "A1.1-s11",
+      "recordingStart": 5804.52,
+      "page": "a11-ab:46",
+      "start": 49.8,
+      "end": 65.0
+    },
+    "A1.1-s11-l13": {
+      "scene": "Mein Beruf",
+      "fr": "Écoute comment ils parlent de leurs activités et de ce qu’ils savent faire.",
+      "ar": "انتبه إلى طريقة الحديث عن الأنشطة والقدرات.",
+      "recording": "A1.1-s11",
+      "recordingStart": 7480.04,
+      "page": "a11-kb:38",
+      "start": 43.55,
+      "end": 63.1
+    },
+    "A1.1-s11-l19": {
+      "scene": "Was macht dir Spaß?",
+      "fr": "Écoute comment ils parlent de leurs activités et de ce qu’ils savent faire.",
+      "ar": "انتبه إلى طريقة الحديث عن الأنشطة والقدرات.",
+      "recording": "A1.1-s11",
+      "recordingStart": 10442.2,
+      "page": "a11-kb:43"
+    },
+    "A1.1-s12-l01": {
+      "scene": "Alltag und Freizeit",
+      "fr": "Écoute comment ils parlent de leurs activités et de ce qu’ils savent faire.",
+      "ar": "انتبه إلى طريقة الحديث عن الأنشطة والقدرات.",
+      "recording": "A1.1-s12",
+      "recordingStart": 561.16,
+      "page": "a11-kb:43"
+    },
+    "A1.1-s12-l04": {
+      "scene": "Bist du fit?",
+      "fr": "Écoute comment ils parlent de leurs activités et de ce qu’ils savent faire.",
+      "ar": "انتبه إلى طريقة الحديث عن الأنشطة والقدرات.",
+      "recording": "A1.1-s12",
+      "recordingStart": 2080.09,
+      "page": "a11-kb:44"
+    },
+    "A1.1-s12-l07": {
+      "scene": "Mit freundlichen Grüßen",
+      "fr": "Repère le moment proposé et les mots qui l’introduisent.",
+      "ar": "انتبه إلى الموعد المقترح وإلى الكلمات التي تسبقه.",
+      "recording": "A1.1-s12",
+      "recordingStart": 3694.14,
+      "page": "a11-kb:45"
+    },
+    "A1.1-s12-l10": {
+      "scene": "Wann spielen wir?",
+      "fr": "Repère le moment proposé et les mots qui l’introduisent.",
+      "ar": "انتبه إلى الموعد المقترح وإلى الكلمات التي تسبقه.",
+      "recording": "A1.1-s12",
+      "recordingStart": 5101.96,
+      "page": "a11-kb:46"
+    },
+    "A1.1-s12-l13": {
+      "scene": "Wie spät ist es?",
+      "fr": "Repère le moment proposé et les mots qui l’introduisent.",
+      "ar": "انتبه إلى الموعد المقترح وإلى الكلمات التي تسبقه.",
+      "recording": "A1.1-s12",
+      "recordingStart": 7213.37,
+      "page": "a11-ab:62"
+    },
+    "A1.1-s12-l16": {
+      "scene": "Hast du morgen Zeit?",
+      "fr": "Repère le moment proposé et les mots qui l’introduisent.",
+      "ar": "انتبه إلى الموعد المقترح وإلى الكلمات التي تسبقه.",
+      "recording": "A1.1-s12",
+      "recordingStart": 9003.33,
+      "page": "a11-kb:47",
+      "start": 7.7,
+      "end": 16.8
+    },
+    "A1.1-s13-l01": {
+      "scene": "Ich mag (nicht)!",
+      "fr": "Repère la question sur ce que Nico aime et sa réponse.",
+      "ar": "انتبه إلى السؤال عمّا يحبّه نيكو وإلى إجابته.",
+      "recording": "A1.1-s13",
+      "recordingStart": 366.11,
+      "page": "a11-kb:49",
+      "start": 64.0,
+      "end": 80.95
+    },
+    "A1.1-s13-l05": {
+      "scene": "Wie viel Mehl?",
+      "fr": "Écoute comment les personnages parlent du repas, des ingrédients ou de leur commande.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن الطعام أو المكونات أو الطلب.",
+      "recording": "A1.1-s13",
+      "recordingStart": 2145.73,
+      "page": "a11-kb:52"
+    },
+    "A1.1-s13-l07": {
+      "scene": "Eine Pizza bitte!",
+      "fr": "Repère ce que Nico commande et le verbe qu’il utilise.",
+      "ar": "حدّد ما يطلبه نيكو والفعل الذي يستخدمه.",
+      "recording": "A1.1-s13",
+      "recordingStart": 3069.04,
+      "page": "a11-kb:50",
+      "start": 34.75,
+      "end": 43.6
+    },
+    "A1.1-s13-l10": {
+      "scene": "Ich mag (nicht)!",
+      "fr": "Écoute comment les deux personnes comparent leurs goûts.",
+      "ar": "استمع إلى طريقة المقارنة بين أذواق الشخصين.",
+      "recording": "A1.1-s13",
+      "recordingStart": 4356.99,
+      "page": "a11-kb:52",
+      "start": 78.45,
+      "end": 93.0
+    },
+    "A1.1-s13-l13": {
+      "scene": "Zahlen bitte!",
+      "fr": "Écoute le montant et la formule utilisée pour régler la commande.",
+      "ar": "استمع إلى المبلغ وإلى الصيغة المستخدمة لدفع ثمن الطلب.",
+      "recording": "A1.1-s13",
+      "recordingStart": 5768.33,
+      "page": "a11-kb:52",
+      "start": 24.05,
+      "end": 39.65
+    },
+    "A1.1-s13-l16": {
+      "scene": "Mit Bus und Bahn",
+      "fr": "Repère le moyen de transport et l’information qui permet de suivre le trajet.",
+      "ar": "انتبه إلى وسيلة النقل والمعلومة اللازمة لمتابعة الطريق.",
+      "recording": "A1.1-s13",
+      "recordingStart": 7266.26,
+      "page": "a11-ab:71",
+      "start": 11.1,
+      "end": 20.15
+    },
+    "A1.1-s13-l19": {
+      "scene": "Bahnreisen",
+      "fr": "Repère le moyen de transport et l’information qui permet de suivre le trajet.",
+      "ar": "انتبه إلى وسيلة النقل والمعلومة اللازمة لمتابعة الطريق.",
+      "recording": "A1.1-s13",
+      "recordingStart": 8851.51,
+      "page": "a11-kb:57",
+      "start": 65.85,
+      "end": 78.58
+    },
+    "A1.1-s14-l01": {
+      "scene": "Bahnreisen",
+      "fr": "Repère le moyen de transport et l’information qui permet de suivre le trajet.",
+      "ar": "انتبه إلى وسيلة النقل والمعلومة اللازمة لمتابعة الطريق.",
+      "recording": "A1.1-s14",
+      "recordingStart": 376.77,
+      "page": "a11-kb:57",
+      "start": 47.58,
+      "end": 66.25
+    },
+    "A1.1-s14-l04": {
+      "scene": "Mit Bus und Bahn",
+      "fr": "Repère le moyen de transport et l’information qui permet de suivre le trajet.",
+      "ar": "انتبه إلى وسيلة النقل والمعلومة اللازمة لمتابعة الطريق.",
+      "recording": "A1.1-s14",
+      "recordingStart": 2019.28,
+      "page": "a11-kb:58",
+      "start": 19.45,
+      "end": 28.25
+    },
+    "A1.1-s14-l07": {
+      "scene": "Unterwegs",
+      "fr": "Repère le moyen de transport et l’information qui permet de suivre le trajet.",
+      "ar": "انتبه إلى وسيلة النقل والمعلومة اللازمة لمتابعة الطريق.",
+      "recording": "A1.1-s14",
+      "recordingStart": 3915.16,
+      "page": "a11-kb:59"
+    },
+    "A1.1-s14-l10": {
+      "scene": "Tageszeiten",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s14",
+      "recordingStart": 6073.2,
+      "page": "a11-kb:63",
+      "start": 6.65,
+      "end": 25.7
+    },
+    "A1.1-s14-l13": {
+      "scene": "Am Sonntag koche ich",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s14",
+      "recordingStart": 7436.91,
+      "page": "a11-kb:62",
+      "start": 20.75,
+      "end": 34.28
+    },
+    "A1.1-s14-l16": {
+      "scene": "Der Ausflug",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s14",
+      "recordingStart": 8937.01,
+      "page": "a11-kb:63",
+      "start": 36.98,
+      "end": 48.98
+    },
+    "A1.1-s14-l19": {
+      "scene": "Der Ausflug",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s14",
+      "recordingStart": 10375.21,
+      "page": "a11-kb:57",
+      "start": 16.4,
+      "end": 35.95
+    },
+    "A1.1-s14-l22": {
+      "scene": "Am Sonntag koche ich",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s14",
+      "recordingStart": 12203.9,
+      "page": "a11-ab:86",
+      "start": 64.0,
+      "end": 74.75
+    },
+    "A1.1-s15-l01": {
+      "scene": "Wie war dein Urlaub?",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 75.06,
+      "page": "a11-kb:61",
+      "start": 43.8,
+      "end": 54.8
+    },
+    "A1.1-s15-l07": {
+      "scene": "So feiern wir!",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 3024.75,
+      "page": "a11-kb:64",
+      "start": 14.0,
+      "end": 37.05
+    },
+    "A1.1-s15-l10": {
+      "scene": "Feste und Feiertage",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 4395.96,
+      "page": "a11-kb:65",
+      "start": 58.4,
+      "end": 76.6
+    },
+    "A1.1-s15-l13": {
+      "scene": "Alte und neue Freunde",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 5993.53,
+      "page": "a11-kb:66"
+    },
+    "A1.1-s15-l16": {
+      "scene": "Ich war schon in Berlin",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 7432.6,
+      "page": "a11-kb:94",
+      "start": 74.16,
+      "end": 86.27
+    },
+    "A1.1-s15-l19": {
+      "scene": "Der Ausflug",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A1.1-s15",
+      "recordingStart": 9011.24,
+      "page": "a11-ab:92",
+      "start": 7.4,
+      "end": 35.9
+    },
+    "A1.2-s1-l01": {
+      "scene": "An der Ampel links",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 38.67,
+      "page": "a12-kb:11",
+      "start": 50.97,
+      "end": 70.14
+    },
+    "A1.2-s1-l07": {
+      "scene": "An der Ampel links",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 3396.61,
+      "page": "a12-kb:13",
+      "start": 87.05,
+      "end": 98.7
+    },
+    "A1.2-s1-l09": {
+      "scene": "Leben in Deutschland",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 4281.07,
+      "page": "a12-kb:11"
+    },
+    "A1.2-s1-l14": {
+      "scene": "An der Ampel links",
+      "fr": "Repère comment ils situent le magasin, puis comment ils demandent le chemin.",
+      "ar": "انتبه إلى طريقة تحديد موقع المتجر ثم السؤال عن الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 6626.82,
+      "page": "a12-kb:12",
+      "start": 41.65,
+      "end": 55.95
+    },
+    "A1.2-s1-l16": {
+      "scene": "An der Ampel links",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 8091.89,
+      "page": "a12-ab:9",
+      "start": 69.9,
+      "end": 84.85
+    },
+    "A1.2-s1-l20": {
+      "scene": "Meine Wohnung",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s1",
+      "recordingStart": 9941.59,
+      "page": "a12-kb:16",
+      "start": 50.9,
+      "end": 59.6
+    },
+    "A1.2-s1-l22": {
+      "scene": "Mit Bus und Bahn",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s1",
+      "recordingStart": 10935.71,
+      "page": "a12-ab:12",
+      "start": 16.3,
+      "end": 28.25
+    },
+    "A1.2-s2-l01": {
+      "scene": "Personen beschreiben",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 67.84,
+      "page": "a12-kb:6",
+      "start": 96.0,
+      "end": 109.4
+    },
+    "A1.2-s2-l04": {
+      "scene": "Unser Haus",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 1596.53,
+      "page": "a12-kb:16",
+      "start": 6.78,
+      "end": 23.1
+    },
+    "A1.2-s2-l07": {
+      "scene": "Auf Wohnungssuche",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 3334.66,
+      "page": "a12-kb:17"
+    },
+    "A1.2-s2-l10": {
+      "scene": "Anders als ihr",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 5605.53,
+      "page": "a12-kb:18"
+    },
+    "A1.2-s2-l13": {
+      "scene": "Der Umzug",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 7756.49,
+      "page": "a12-kb:19",
+      "start": 20.4,
+      "end": 43.25
+    },
+    "A1.2-s2-l16": {
+      "scene": "Nachbarschaft",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s2",
+      "recordingStart": 9223.88,
+      "page": "a12-kb:22"
+    },
+    "A1.2-s3-l01": {
+      "scene": "An der Ampel links",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s3",
+      "recordingStart": 247.13,
+      "page": "a12-kb:24",
+      "start": 53.75,
+      "end": 83.9
+    },
+    "A1.2-s3-l04": {
+      "scene": "Meine Wohnung",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s3",
+      "recordingStart": 1794.62,
+      "page": "a12-kb:24",
+      "start": 42.9,
+      "end": 52.2
+    },
+    "A1.2-s3-l07": {
+      "scene": "Wo ist der Aufzug?",
+      "fr": "Repère comment les personnages décrivent un lieu ou un logement.",
+      "ar": "انتبه إلى طريقة وصف المكان أو المسكن.",
+      "recording": "A1.2-s3",
+      "recordingStart": 3120.94,
+      "page": "a12-kb:27"
+    },
+    "A1.2-s3-l10": {
+      "scene": "Im Hotel",
+      "fr": "Repère la demande, puis la réponse qui fait avancer la conversation.",
+      "ar": "انتبه إلى الطلب ثم إلى الردّ الذي يواصل المحادثة.",
+      "recording": "A1.2-s3",
+      "recordingStart": 6292.55,
+      "page": "a12-ab:27",
+      "start": 17.83,
+      "end": 39.95
+    },
+    "A1.2-s3-l13": {
+      "scene": "Im Hotel",
+      "fr": "Repère la demande, puis la réponse qui fait avancer la conversation.",
+      "ar": "انتبه إلى الطلب ثم إلى الردّ الذي يواصل المحادثة.",
+      "recording": "A1.2-s3",
+      "recordingStart": 7787.94,
+      "page": "a12-kb:28",
+      "start": 86.35,
+      "end": 96.78
+    },
+    "A1.2-s3-l16": {
+      "scene": "Zu spät!?",
+      "fr": "Repère la demande, puis la réponse qui fait avancer la conversation.",
+      "ar": "انتبه إلى الطلب ثم إلى الردّ الذي يواصل المحادثة.",
+      "recording": "A1.2-s3",
+      "recordingStart": 9191.22,
+      "page": "a12-kb:29"
+    },
+    "A1.2-s3-l19": {
+      "scene": "Hast du morgen Zeit?",
+      "fr": "Repère la demande, puis la réponse qui fait avancer la conversation.",
+      "ar": "انتبه إلى الطلب ثم إلى الردّ الذي يواصل المحادثة.",
+      "recording": "A1.2-s3",
+      "recordingStart": 10766.43,
+      "page": "a12-kb:29",
+      "start": 52.15,
+      "end": 62.45
+    },
+    "A1.2-s4-l01": {
+      "scene": "Ich träume von …",
+      "fr": "Repère le verbe que la personne utilise pour exprimer un souhait ou un projet.",
+      "ar": "انتبه إلى الفعل المستخدم للتعبير عن رغبة أو مشروع.",
+      "recording": "A1.2-s4",
+      "recordingStart": 370.4,
+      "page": "a12-kb:31"
+    },
+    "A1.2-s4-l04": {
+      "scene": "Berufswahl",
+      "fr": "Repère le verbe que la personne utilise pour exprimer un souhait ou un projet.",
+      "ar": "انتبه إلى الفعل المستخدم للتعبير عن رغبة أو مشروع.",
+      "recording": "A1.2-s4",
+      "recordingStart": 1723.78,
+      "page": "a12-kb:32"
+    },
+    "A1.2-s4-l07": {
+      "scene": "Traumberufe",
+      "fr": "Repère le verbe que la personne utilise pour exprimer un souhait ou un projet.",
+      "ar": "انتبه إلى الفعل المستخدم للتعبير عن رغبة أو مشروع.",
+      "recording": "A1.2-s4",
+      "recordingStart": 3222.53,
+      "page": "a12-kb:33",
+      "start": 48.0,
+      "end": 65.35
+    },
+    "A1.2-s4-l10": {
+      "scene": "Pläne machen",
+      "fr": "Repère le verbe que la personne utilise pour exprimer un souhait ou un projet.",
+      "ar": "انتبه إلى الفعل المستخدم للتعبير عن رغبة أو مشروع.",
+      "recording": "A1.2-s4",
+      "recordingStart": 4707.01,
+      "page": "a12-kb:33",
+      "start": 21.85,
+      "end": 32.51
+    },
+    "A1.2-s4-l13": {
+      "scene": "Nehmen Sie …",
+      "fr": "Écoute comment la personne décrit un problème ou donne un conseil.",
+      "ar": "لاحظ كيف يصف الشخص مشكلة أو يقدم نصيحة.",
+      "recording": "A1.2-s4",
+      "recordingStart": 6168.02,
+      "page": "a12-kb:36"
+    },
+    "A1.2-s4-l16": {
+      "scene": "Geht es dir gut?",
+      "fr": "Écoute comment la personne décrit un problème ou donne un conseil.",
+      "ar": "لاحظ كيف يصف الشخص مشكلة أو يقدم نصيحة.",
+      "recording": "A1.2-s4",
+      "recordingStart": 7937.08,
+      "page": "a12-kb:36"
+    },
+    "A1.2-s4-l19": {
+      "scene": "Beim Arzt",
+      "fr": "Écoute comment la personne décrit un problème ou donne un conseil.",
+      "ar": "لاحظ كيف يصف الشخص مشكلة أو يقدم نصيحة.",
+      "recording": "A1.2-s4",
+      "recordingStart": 9492.74,
+      "page": "a12-kb:37"
+    },
+    "A1.2-s5-l01": {
+      "scene": "Herzlichen Glückwunsch!",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s5",
+      "recordingStart": 265.96,
+      "page": "a12-kb:52"
+    },
+    "A1.2-s5-l04": {
+      "scene": "Personen beschreiben",
+      "fr": "Relève un mot ou un groupe de mots qui décrit une personne.",
+      "ar": "استخرج كلمة أو عبارة تصف شخصًا.",
+      "recording": "A1.2-s5",
+      "recordingStart": 1837.95,
+      "page": "a12-ab:56",
+      "start": 71.45,
+      "end": 88.1
+    },
+    "A1.2-s5-l07": {
+      "scene": "Wohngemeinschaft",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s5",
+      "recordingStart": 3293.15,
+      "page": "a12-kb:47",
+      "start": 32.88,
+      "end": 56.38
+    },
+    "A1.2-s5-l10": {
+      "scene": "Wohngemeinschaft",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s5",
+      "recordingStart": 5152.47,
+      "page": "a12-kb:48",
+      "start": 33.05,
+      "end": 61.95
+    },
+    "A1.2-s5-l16": {
+      "scene": "Haushaltsarbeit",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s5",
+      "recordingStart": 8911.96,
+      "page": "a12-kb:50",
+      "start": 47.88,
+      "end": 66.0
+    },
+    "A1.2-s6-l01": {
+      "scene": "Der Ticketautomat",
+      "fr": "Repère la demande, puis la réponse qui fait avancer la conversation.",
+      "ar": "انتبه إلى الطلب ثم إلى الردّ الذي يواصل المحادثة.",
+      "recording": "A1.2-s6",
+      "recordingStart": 187.14,
+      "page": "a12-kb:40"
+    },
+    "A1.2-s6-l07": {
+      "scene": "Pläne machen",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s6",
+      "recordingStart": 2575.88,
+      "page": "a12-ab:46",
+      "start": 6.49,
+      "end": 21.79
+    },
+    "A1.2-s6-l10": {
+      "scene": "Haushaltsarbeit",
+      "fr": "Repère le verbe que la personne utilise pour exprimer un souhait ou un projet.",
+      "ar": "انتبه إلى الفعل المستخدم للتعبير عن رغبة أو مشروع.",
+      "recording": "A1.2-s6",
+      "recordingStart": 3886.41,
+      "page": "a12-ab:42",
+      "start": 12.45,
+      "end": 29.46
+    },
+    "A1.2-s6-l13": {
+      "scene": "An der Ampel links",
+      "fr": "Écoute la demande et repère les indications qui permettent de suivre le trajet.",
+      "ar": "استمع إلى السؤال وانتبه إلى الإرشادات التي تساعدك على متابعة الطريق.",
+      "recording": "A1.2-s6",
+      "recordingStart": 6475.47,
+      "page": "a12-ab:44",
+      "start": 70.11,
+      "end": 98.7
+    },
+    "A1.2-s6-l16": {
+      "scene": "Mein Traumpartner",
+      "fr": "Relève un mot ou un groupe de mots qui décrit une personne.",
+      "ar": "استخرج كلمة أو عبارة تصف شخصًا.",
+      "recording": "A1.2-s6",
+      "recordingStart": 8062.54,
+      "page": "a12-kb:44"
+    },
+    "A1.2-s6-l19": {
+      "scene": "Damals",
+      "fr": "Relève un mot ou un groupe de mots qui décrit une personne.",
+      "ar": "استخرج كلمة أو عبارة تصف شخصًا.",
+      "recording": "A1.2-s6",
+      "recordingStart": 9563.58,
+      "page": "a12-kb:44",
+      "start": 31.95,
+      "end": 51.13
+    },
+    "A1.2-s6-l22": {
+      "scene": "Personen beschreiben",
+      "fr": "Relève un mot ou un groupe de mots qui décrit une personne.",
+      "ar": "استخرج كلمة أو عبارة تصف شخصًا.",
+      "recording": "A1.2-s6",
+      "recordingStart": 10820.78,
+      "page": "a12-kb:45",
+      "start": 108.6,
+      "end": 122.6
+    },
+    "A1.2-s7-l01": {
+      "scene": "Haushaltsarbeit",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 293.36,
+      "page": "a12-kb:51",
+      "start": 47.7,
+      "end": 75.48
+    },
+    "A1.2-s7-l02": {
+      "scene": "Wohngemeinschaft",
+      "fr": "Repère la tâche à faire et la façon dont elle est demandée.",
+      "ar": "انتبه إلى المهمة المطلوبة وإلى صيغة الطلب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 871.34,
+      "page": "a12-ab:70",
+      "start": 27.0,
+      "end": 53.92
+    },
+    "A1.2-s7-l07": {
+      "scene": "Das meinen Sie nicht ernst!",
+      "fr": "Écoute comment les personnages disent ce qui est possible, permis ou nécessaire.",
+      "ar": "لاحظ كيف يعبّر الأشخاص عمّا يمكن فعله أو عمّا هو مسموح أو واجب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 3970.65,
+      "page": "a12-kb:51"
+    },
+    "A1.2-s7-l09": {
+      "scene": "Kinder",
+      "fr": "Écoute comment les personnages disent ce qui est possible, permis ou nécessaire.",
+      "ar": "لاحظ كيف يعبّر الأشخاص عمّا يمكن فعله أو عمّا هو مسموح أو واجب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 5035.76,
+      "page": "a12-kb:51",
+      "start": 70.0,
+      "end": 96.87
+    },
+    "A1.2-s7-l15": {
+      "scene": "Kinder",
+      "fr": "Écoute comment les personnages disent ce qui est possible, permis ou nécessaire.",
+      "ar": "لاحظ كيف يعبّر الأشخاص عمّا يمكن فعله أو عمّا هو مسموح أو واجب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 8353.72,
+      "page": "a12-kb:53",
+      "start": 56.0,
+      "end": 80.41
+    },
+    "A1.2-s7-l17": {
+      "scene": "Mein Beruf",
+      "fr": "Écoute comment les personnages disent ce qui est possible, permis ou nécessaire.",
+      "ar": "لاحظ كيف يعبّر الأشخاص عمّا يمكن فعله أو عمّا هو مسموح أو واجب.",
+      "recording": "A1.2-s7",
+      "recordingStart": 9697.73,
+      "page": "a12-kb:53",
+      "start": 63.55,
+      "end": 81.05
+    },
+    "A1.2-s8-l01": {
+      "scene": "Das passt gut!",
+      "fr": "Repère le nom de l’objet ou la formule utilisée pour le demander.",
+      "ar": "انتبه إلى اسم الشيء أو الصيغة المستخدمة لطلبه.",
+      "recording": "A1.2-s8",
+      "recordingStart": 523.13,
+      "page": "a12-kb:12",
+      "start": 68.25,
+      "end": 89.65
+    },
+    "A1.2-s8-l05": {
+      "scene": "Mein Lieblingspulli",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s8",
+      "recordingStart": 2605.89,
+      "page": "a12-kb:63"
+    },
+    "A1.2-s8-l07": {
+      "scene": "Wie wird das Wetter?",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s8",
+      "recordingStart": 3437.68,
+      "page": "a12-kb:63",
+      "start": 29.55,
+      "end": 49.3
+    },
+    "A1.2-s8-l09": {
+      "scene": "Wie war dein Urlaub?",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s8",
+      "recordingStart": 4516.55,
+      "page": "a12-kb:64",
+      "start": 31.5,
+      "end": 42.0
+    },
+    "A1.2-s8-l14": {
+      "scene": "Wie wird das Wetter?",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s8",
+      "recordingStart": 6920.74,
+      "page": "a12-kb:59",
+      "start": 22.4,
+      "end": 40.43
+    },
+    "A1.2-s8-l16": {
+      "scene": "Wie war dein Urlaub?",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s8",
+      "recordingStart": 7956.28,
+      "page": "a12-kb:66",
+      "start": 21.0,
+      "end": 41.9
+    },
+    "A1.2-s9-l01": {
+      "scene": "Jahreszeiten",
+      "fr": "Repère comment ils décrivent le temps ou justifient un choix.",
+      "ar": "انتبه إلى وصف الطقس أو إلى سبب الاختيار.",
+      "recording": "A1.2-s9",
+      "recordingStart": 253.88,
+      "page": "a12-kb:67"
+    },
+    "A1.2-s9-l03": {
+      "scene": "So feiern wir!",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 1134.09,
+      "page": "a12-kb:67",
+      "start": 8.9,
+      "end": 26.8
+    },
+    "A1.2-s9-l07": {
+      "scene": "Feste und Feiertage",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 3069.81,
+      "page": "a12-kb:68",
+      "start": 79.45,
+      "end": 110.38
+    },
+    "A1.2-s9-l09": {
+      "scene": "Lieblingsfeste",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 4090.06,
+      "page": "a12-kb:69"
+    },
+    "A1.2-s9-l11": {
+      "scene": "Passende Geschenke",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 5055.23,
+      "page": "a12-kb:69"
+    },
+    "A1.2-s9-l16": {
+      "scene": "Hast du morgen Zeit?",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 7499.83,
+      "page": "a12-kb:70",
+      "start": 18.0,
+      "end": 44.7
+    },
+    "A1.2-s9-l19": {
+      "scene": "Ein Jahr – viele Feste",
+      "fr": "Repère la formule qui convient à l’occasion et la façon dont on y répond.",
+      "ar": "انتبه إلى العبارة المناسبة للمناسبة وإلى طريقة الرد عليها.",
+      "recording": "A1.2-s9",
+      "recordingStart": 8961.18,
+      "page": "a12-kb:70"
+    },
+    "A2.1-s1-l01": {
+      "scene": "Familiengeschichten",
+      "fr": "Écoute comment ils parlent d’un proche ou d’un souvenir de famille.",
+      "ar": "انتبه إلى طريقة الحديث عن أحد الأقارب أو عن ذكرى عائلية.",
+      "recording": "A2.1-s1",
+      "recordingStart": 351.41,
+      "page": "a21-kb:1",
+      "start": 48.5,
+      "end": 63.4
+    },
+    "A2.1-s1-l03": {
+      "scene": "Das Leben heute und damals",
+      "fr": "Écoute comment ils parlent d’un proche ou d’un souvenir de famille.",
+      "ar": "انتبه إلى طريقة الحديث عن أحد الأقارب أو عن ذكرى عائلية.",
+      "recording": "A2.1-s1",
+      "recordingStart": 1402.58,
+      "page": "a21-kb:11"
+    },
+    "A2.1-s1-l07": {
+      "scene": "Familiengeschichten",
+      "fr": "Écoute comment ils parlent d’un proche ou d’un souvenir de famille.",
+      "ar": "انتبه إلى طريقة الحديث عن أحد الأقارب أو عن ذكرى عائلية.",
+      "recording": "A2.1-s1",
+      "recordingStart": 3220.88,
+      "page": "a21-kb:12",
+      "start": 31.9,
+      "end": 43.9
+    },
+    "A2.1-s1-l11": {
+      "scene": "Damals",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A2.1-s1",
+      "recordingStart": 5026.74,
+      "page": "a21-ab:8",
+      "start": 36.3,
+      "end": 59.1
+    },
+    "A2.1-s1-l13": {
+      "scene": "Der Film war toll!",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A2.1-s1",
+      "recordingStart": 5974.56,
+      "page": "a21-kb:13"
+    },
+    "A2.1-s1-l15": {
+      "scene": "Tageszeiten",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A2.1-s1",
+      "recordingStart": 6974.32,
+      "page": "a21-kb:11",
+      "start": 37.8,
+      "end": 57.6
+    },
+    "A2.1-s1-l21": {
+      "scene": "Der Ausflug",
+      "fr": "Repère la façon dont les personnages racontent une action passée.",
+      "ar": "لاحظ كيف يتحدث الأشخاص عن حدث وقع في الماضي.",
+      "recording": "A2.1-s1",
+      "recordingStart": 10001.98,
+      "page": "a21-ab:9",
+      "start": 29.6,
+      "end": 49.1
+    },
+    "A2.1-s1-l23": {
+      "scene": "Unser Haus",
+      "fr": "Écoute comment ils parlent d’un proche ou d’un souvenir de famille.",
+      "ar": "انتبه إلى طريقة الحديث عن أحد الأقارب أو عن ذكرى عائلية.",
+      "recording": "A2.1-s1",
+      "recordingStart": 10819.32,
+      "page": "a21-kb:13",
+      "start": 23.55,
+      "end": 44.5
+    },
+    "A2.1-s2-l01": {
+      "scene": "Der Umzug",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 350.12,
+      "page": "a21-kb:14",
+      "start": 19.8,
+      "end": 40.25
+    },
+    "A2.1-s2-l02": {
+      "scene": "Der Umzug",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 833.53,
+      "page": "a21-kb:15",
+      "start": 20.65,
+      "end": 35.4
+    },
+    "A2.1-s2-l06": {
+      "scene": "Sofa, Sessel und Tisch",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 2721.46,
+      "page": "a21-kb:15",
+      "start": 32.99,
+      "end": 47.8
+    },
+    "A2.1-s2-l09": {
+      "scene": "Im Filmstudio",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 4269.3,
+      "page": "a21-kb:18"
+    },
+    "A2.1-s2-l14": {
+      "scene": "Der Umzug",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 7446.85,
+      "page": "a21-kb:16",
+      "start": 26.2,
+      "end": 43.55
+    },
+    "A2.1-s2-l18": {
+      "scene": "Der Umzug",
+      "fr": "Repère la différence entre un endroit où se trouve un objet et celui où on le déplace.",
+      "ar": "لاحظ الفرق بين مكان وجود الشيء والمكان الذي يُنقَل إليه.",
+      "recording": "A2.1-s2",
+      "recordingStart": 9377.23,
+      "page": "a21-kb:18",
+      "start": 30.35,
+      "end": 43.3
+    },
+    "A2.1-s4-l01": {
+      "scene": "Eine Stadtbesichtigung",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-kb:21",
+      "recording": "A2.1-s4",
+      "recordingStart": 157
+    },
+    "A2.1-s4-l02": {
+      "scene": "Mengen und Preise",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-kb:27",
+      "recording": "A2.1-s4",
+      "recordingStart": 317,
+      "start": 32.2,
+      "end": 57.15
+    },
+    "A2.1-s4-l03": {
+      "scene": "Sonst noch etwas?",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-kb:28",
+      "recording": "A2.1-s4",
+      "recordingStart": 2690,
+      "start": 39.9,
+      "end": 62.1
+    },
+    "A2.1-s4-l04": {
+      "scene": "Sonst noch etwas?",
+      "fr": "Écoute comment le vendeur décrit les produits et comment le client les demande.",
+      "ar": "استمع إلى وصف البائع للمنتجات وطريقة طلب الزبون لها.",
+      "page": "a21-kb:28",
+      "recording": "A2.1-s4",
+      "recordingStart": 4710,
+      "start": 32.85,
+      "end": 48.35
+    },
+    "A2.1-s4-l05": {
+      "scene": "Reklamation",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-kb:29",
+      "recording": "A2.1-s4",
+      "recordingStart": 6880
+    },
+    "A2.1-s4-l06": {
+      "scene": "Sonst noch etwas?",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-ab:31",
+      "recording": "A2.1-s4",
+      "recordingStart": 7720,
+      "start": 14.9,
+      "end": 41.1
+    },
+    "A2.1-s4-l07": {
+      "scene": "Lebensmittel",
+      "fr": "Repère une formule utile dans la scène. Essaie ensuite les mots ou la structure vus dans ton cours.",
+      "ar": "استخرج عبارة مفيدة من المشهد، ثم جرّب مفردات الدرس أو بنيته.",
+      "page": "a21-ab:32",
+      "recording": "A2.1-s4",
+      "recordingStart": 9735,
+      "start": 32.5,
+      "end": 70.75
+    }
+  },
+  "supplemental": [
+    {
+      "id": "A2.1-s4-l01",
+      "level": "A2.1",
+      "title": "Donner son avis sur une sortie",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l01.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 38.13,
+      "mediaStart": 157,
+      "mediaEnd": 317,
+      "sourceStart": 157,
+      "sourceEnd": 317,
+      "sourceSegments": [
+        [
+          157,
+          317
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-kb",
+          "start": 21,
+          "end": 22,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-kb",
+          "page": 21,
+          "time": 157
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Das Angebot gefällt mir.",
+          "fr": "L’offre me plaît.",
+          "ar": "أعجبني العرض.",
+          "key": "a21-kb:21",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l01-1.mp3",
+          "words": [
+            [
+              0,
+              600,
+              "Das"
+            ],
+            [
+              600,
+              1340,
+              "Angebot"
+            ],
+            [
+              1340,
+              1860,
+              "gefällt"
+            ],
+            [
+              1860,
+              2220,
+              "mir"
+            ]
+          ]
+        },
+        {
+          "text": "Ich würde lieber eine Stadt besichtigen.",
+          "fr": "Je préférerais visiter une ville.",
+          "ar": "أفضّل زيارة مدينة.",
+          "key": "a21-kb:21",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l01-2.mp3",
+          "words": [
+            [
+              0,
+              480,
+              "Ich"
+            ],
+            [
+              480,
+              860,
+              "würde"
+            ],
+            [
+              860,
+              1300,
+              "lieber"
+            ],
+            [
+              1300,
+              1720,
+              "eine"
+            ],
+            [
+              1720,
+              2060,
+              "Stadt"
+            ],
+            [
+              2060,
+              2840,
+              "besichtigen"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Dis quelle sortie te plaît. Après gefallen, la personne est au datif.",
+        "ar": "قل أي رحلة تعجبك. يأتي الشخص بعد gefallen في حالة الداتيف."
+      },
+      "silenceSkips": [
+        [
+          175.689,
+          177.98
+        ],
+        [
+          178.524,
+          183.238
+        ],
+        [
+          185.195,
+          264.744
+        ],
+        [
+          281.357,
+          307.127
+        ],
+        [
+          307.457,
+          317
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-kb:21",
+        "id": "6-3",
+        "label": "6"
+      }
+    },
+    {
+      "id": "A2.1-s4-l02",
+      "level": "A2.1",
+      "title": "Lire une liste de courses et parler de ses habitudes",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l02.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 1769.5,
+      "mediaStart": 317,
+      "mediaEnd": 2690,
+      "sourceStart": 317,
+      "sourceEnd": 2690,
+      "sourceSegments": [
+        [
+          317,
+          2690
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-kb",
+          "start": 27,
+          "end": 27,
+          "purpose": "Dans la leçon"
+        },
+        {
+          "book": "a21-ab",
+          "start": 31,
+          "end": 31,
+          "purpose": "Pour pratiquer"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-kb",
+          "page": 27,
+          "time": 317
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Ich kaufe einmal pro Woche ein.",
+          "fr": "Je fais les courses une fois par semaine.",
+          "ar": "أتسوّق مرة في الأسبوع.",
+          "key": "a21-kb:27",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l02-1.mp3",
+          "words": [
+            [
+              0,
+              540,
+              "Ich"
+            ],
+            [
+              540,
+              1000,
+              "kaufe"
+            ],
+            [
+              1000,
+              1560,
+              "einmal"
+            ],
+            [
+              1560,
+              1900,
+              "pro"
+            ],
+            [
+              1900,
+              2260,
+              "Woche"
+            ],
+            [
+              2260,
+              2700,
+              "ein"
+            ]
+          ]
+        },
+        {
+          "text": "Ich schreibe eine Einkaufsliste.",
+          "fr": "J’écris une liste de courses.",
+          "ar": "أكتب قائمة مشتريات.",
+          "key": "a21-kb:27",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l02-2.mp3",
+          "words": [
+            [
+              0,
+              540,
+              "Ich"
+            ],
+            [
+              540,
+              1080,
+              "schreibe"
+            ],
+            [
+              1080,
+              1420,
+              "eine"
+            ],
+            [
+              1420,
+              2600,
+              "Einkaufsliste"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Pour indiquer la fréquence, tu peux dire einmal pro Woche.",
+        "ar": "للتعبير عن التكرار يمكنك أن تقول «einmal pro Woche»."
+      },
+      "silenceSkips": [
+        [
+          317,
+          326.004
+        ],
+        [
+          330.911,
+          337.179
+        ],
+        [
+          337.543,
+          346.02
+        ],
+        [
+          353.966,
+          408.582
+        ],
+        [
+          429.178,
+          430.942
+        ],
+        [
+          433.825,
+          435.815
+        ],
+        [
+          533.044,
+          536.563
+        ],
+        [
+          557.684,
+          561.357
+        ],
+        [
+          561.739,
+          566.158
+        ],
+        [
+          575.26,
+          577.047
+        ],
+        [
+          581.702,
+          583.467
+        ],
+        [
+          609.492,
+          611.807
+        ],
+        [
+          630.531,
+          632.995
+        ],
+        [
+          639.39,
+          642.745
+        ],
+        [
+          655.966,
+          657.774
+        ],
+        [
+          662.88,
+          664.915
+        ],
+        [
+          665.673,
+          702.244
+        ],
+        [
+          703.326,
+          706.002
+        ],
+        [
+          710.469,
+          712.265
+        ],
+        [
+          728.171,
+          731.239
+        ],
+        [
+          740.939,
+          745.81
+        ],
+        [
+          814.432,
+          816.527
+        ],
+        [
+          822.178,
+          824.056
+        ],
+        [
+          825.37,
+          827.182
+        ],
+        [
+          828.175,
+          830.123
+        ],
+        [
+          832.608,
+          838.05
+        ],
+        [
+          877.381,
+          879.389
+        ],
+        [
+          954.843,
+          956.967
+        ],
+        [
+          958.608,
+          961.009
+        ],
+        [
+          987.025,
+          989.463
+        ],
+        [
+          990.574,
+          992.803
+        ],
+        [
+          1104.533,
+          1107.395
+        ],
+        [
+          1123.821,
+          1129.098
+        ],
+        [
+          1131.285,
+          1135.315
+        ],
+        [
+          1136.541,
+          1139.513
+        ],
+        [
+          1142.205,
+          1143.886
+        ],
+        [
+          1170.878,
+          1173.295
+        ],
+        [
+          1177.112,
+          1180.58
+        ],
+        [
+          1182.266,
+          1192.578
+        ],
+        [
+          1197.831,
+          1200.083
+        ],
+        [
+          1207.715,
+          1219.281
+        ],
+        [
+          1222.057,
+          1226.701
+        ],
+        [
+          1237.223,
+          1239.236
+        ],
+        [
+          1258.12,
+          1260.113
+        ],
+        [
+          1312.038,
+          1317.28
+        ],
+        [
+          1317.666,
+          1329.579
+        ],
+        [
+          1331.601,
+          1333.447
+        ],
+        [
+          1355.208,
+          1357.682
+        ],
+        [
+          1360.041,
+          1368.351
+        ],
+        [
+          1370.51,
+          1372.202
+        ],
+        [
+          1374.084,
+          1381.159
+        ],
+        [
+          1382.046,
+          1387.746
+        ],
+        [
+          1388.37,
+          1399.564
+        ],
+        [
+          1429.479,
+          1432.336
+        ],
+        [
+          1444.346,
+          1447.056
+        ],
+        [
+          1451.029,
+          1453.637
+        ],
+        [
+          1454.491,
+          1456.212
+        ],
+        [
+          1464.816,
+          1466.596
+        ],
+        [
+          1484.416,
+          1488.36
+        ],
+        [
+          1489.172,
+          1491.89
+        ],
+        [
+          1493.373,
+          1501.155
+        ],
+        [
+          1518.444,
+          1520.402
+        ],
+        [
+          1534.34,
+          1538.213
+        ],
+        [
+          1539.087,
+          1540.95
+        ],
+        [
+          1559.735,
+          1562.289
+        ],
+        [
+          1568.214,
+          1581.262
+        ],
+        [
+          1587.638,
+          1591.229
+        ],
+        [
+          1591.626,
+          1606.93
+        ],
+        [
+          1617.571,
+          1619.82
+        ],
+        [
+          1639.514,
+          1641.721
+        ],
+        [
+          1655.031,
+          1658.592
+        ],
+        [
+          1683.008,
+          1685.316
+        ],
+        [
+          1686.58,
+          1688.769
+        ],
+        [
+          1692.07,
+          1694.08
+        ],
+        [
+          1717.123,
+          1719.733
+        ],
+        [
+          1727.413,
+          1736.667
+        ],
+        [
+          1744.86,
+          1752.803
+        ],
+        [
+          1753.493,
+          1758.385
+        ],
+        [
+          1764.169,
+          1766.036
+        ],
+        [
+          1782.169,
+          1783.957
+        ],
+        [
+          1784.417,
+          1789.379
+        ],
+        [
+          1793.218,
+          1809.214
+        ],
+        [
+          1812.688,
+          1817.667
+        ],
+        [
+          1824.142,
+          1827.253
+        ],
+        [
+          1867.36,
+          1869.821
+        ],
+        [
+          1876.049,
+          1881.18
+        ],
+        [
+          1885.038,
+          1888.811
+        ],
+        [
+          1899.826,
+          1903.801
+        ],
+        [
+          1906.453,
+          1908.381
+        ],
+        [
+          1937.908,
+          1940.073
+        ],
+        [
+          1942.758,
+          1944.505
+        ],
+        [
+          1965.64,
+          1967.809
+        ],
+        [
+          1968.563,
+          1971.846
+        ],
+        [
+          1973.553,
+          1976.432
+        ],
+        [
+          1976.766,
+          1978.463
+        ],
+        [
+          1998.743,
+          2002.737
+        ],
+        [
+          2044.627,
+          2046.61
+        ],
+        [
+          2069.902,
+          2073.317
+        ],
+        [
+          2075.26,
+          2077.175
+        ],
+        [
+          2149.268,
+          2150.997
+        ],
+        [
+          2181.252,
+          2184.307
+        ],
+        [
+          2191.511,
+          2195.043
+        ],
+        [
+          2199.263,
+          2201.924
+        ],
+        [
+          2204.1,
+          2207.0
+        ],
+        [
+          2217.077,
+          2219.263
+        ],
+        [
+          2223.92,
+          2227.178
+        ],
+        [
+          2232.208,
+          2236.151
+        ],
+        [
+          2236.928,
+          2240.58
+        ],
+        [
+          2241.128,
+          2244.692
+        ],
+        [
+          2262.008,
+          2264.399
+        ],
+        [
+          2272.424,
+          2274.709
+        ],
+        [
+          2293.317,
+          2300.279
+        ],
+        [
+          2302.668,
+          2305.524
+        ],
+        [
+          2336.709,
+          2339.1
+        ],
+        [
+          2374.382,
+          2376.116
+        ],
+        [
+          2412.06,
+          2417.044
+        ],
+        [
+          2427.246,
+          2432.612
+        ],
+        [
+          2496.492,
+          2499.087
+        ],
+        [
+          2509.549,
+          2512.304
+        ],
+        [
+          2514.188,
+          2516.615
+        ],
+        [
+          2517.355,
+          2519.375
+        ],
+        [
+          2520.011,
+          2522.129
+        ],
+        [
+          2524.495,
+          2532.142
+        ],
+        [
+          2535.799,
+          2541.245
+        ],
+        [
+          2542.555,
+          2547.807
+        ],
+        [
+          2549.565,
+          2551.958
+        ],
+        [
+          2554.475,
+          2556.423
+        ],
+        [
+          2581.479,
+          2583.213
+        ],
+        [
+          2583.857,
+          2586.614
+        ],
+        [
+          2612.729,
+          2618.459
+        ],
+        [
+          2619.316,
+          2621.514
+        ],
+        [
+          2623.626,
+          2626.462
+        ],
+        [
+          2626.798,
+          2630.755
+        ],
+        [
+          2633.316,
+          2635.845
+        ],
+        [
+          2636.588,
+          2639.273
+        ],
+        [
+          2639.9,
+          2641.825
+        ],
+        [
+          2644.149,
+          2648.924
+        ],
+        [
+          2668.365,
+          2670.385
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-ab:31",
+        "id": "1-0",
+        "label": "1"
+      }
+    },
+    {
+      "id": "A2.1-s4-l03",
+      "level": "A2.1",
+      "title": "Au supermarché · aliments, emballages et quantités",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l03.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 1401.41,
+      "mediaStart": 2690,
+      "mediaEnd": 4710,
+      "sourceStart": 2690,
+      "sourceEnd": 4710,
+      "sourceSegments": [
+        [
+          2690,
+          4710
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-kb",
+          "start": 28,
+          "end": 28,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-kb",
+          "page": 28,
+          "time": 2690
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Ich hätte gern ein Kilo Tomaten.",
+          "fr": "Je voudrais un kilo de tomates.",
+          "ar": "أودّ كيلوغرامًا من الطماطم.",
+          "key": "a21-kb:28",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l03-1.mp3",
+          "words": [
+            [
+              0,
+              520,
+              "Ich"
+            ],
+            [
+              520,
+              840,
+              "hätte"
+            ],
+            [
+              840,
+              1200,
+              "gern"
+            ],
+            [
+              1200,
+              1540,
+              "ein"
+            ],
+            [
+              1540,
+              1880,
+              "Kilo"
+            ],
+            [
+              1880,
+              2560,
+              "Tomaten"
+            ]
+          ]
+        },
+        {
+          "text": "Eine Flasche Milch, bitte.",
+          "fr": "Une bouteille de lait, s’il vous plaît.",
+          "ar": "زجاجة حليب من فضلك.",
+          "key": "a21-kb:28",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l03-2.mp3",
+          "words": [
+            [
+              0,
+              600,
+              "Eine"
+            ],
+            [
+              600,
+              1140,
+              "Flasche"
+            ],
+            [
+              1140,
+              1760,
+              "Milch"
+            ],
+            [
+              1900,
+              2060,
+              "bitte"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Annonce d’abord la quantité ou le contenant, puis le produit.",
+        "ar": "اذكر الكمية أو العبوة أولًا، ثم اسم المنتج."
+      },
+      "silenceSkips": [
+        [
+          2692.844,
+          2694.851
+        ],
+        [
+          2695.186,
+          2700.286
+        ],
+        [
+          2704.37,
+          2708.945
+        ],
+        [
+          2714.132,
+          2718.292
+        ],
+        [
+          2719.322,
+          2725.32
+        ],
+        [
+          2726.128,
+          2739.623
+        ],
+        [
+          2740.824,
+          2742.891
+        ],
+        [
+          2745.97,
+          2753.449
+        ],
+        [
+          2754.202,
+          2764.501
+        ],
+        [
+          2765.116,
+          2772.742
+        ],
+        [
+          2773.421,
+          2775.944
+        ],
+        [
+          2776.782,
+          2779.575
+        ],
+        [
+          2803.087,
+          2806.53
+        ],
+        [
+          2807.316,
+          2810.356
+        ],
+        [
+          2811.486,
+          2813.647
+        ],
+        [
+          2820.157,
+          2821.865
+        ],
+        [
+          2839.218,
+          2841.468
+        ],
+        [
+          2842.459,
+          2844.791
+        ],
+        [
+          2863.304,
+          2865.043
+        ],
+        [
+          2873.545,
+          2875.218
+        ],
+        [
+          2932.764,
+          2934.917
+        ],
+        [
+          3057.817,
+          3060.422
+        ],
+        [
+          3064.627,
+          3068.738
+        ],
+        [
+          3078.502,
+          3080.359
+        ],
+        [
+          3096.814,
+          3101.639
+        ],
+        [
+          3119.692,
+          3121.765
+        ],
+        [
+          3124.817,
+          3126.55
+        ],
+        [
+          3155.986,
+          3169.514
+        ],
+        [
+          3177.105,
+          3180.213
+        ],
+        [
+          3189.481,
+          3196.284
+        ],
+        [
+          3202.239,
+          3211.853
+        ],
+        [
+          3217.345,
+          3220.041
+        ],
+        [
+          3221.644,
+          3226.783
+        ],
+        [
+          3227.53,
+          3231.86
+        ],
+        [
+          3232.932,
+          3239.11
+        ],
+        [
+          3259.023,
+          3260.809
+        ],
+        [
+          3301.652,
+          3303.71
+        ],
+        [
+          3330.042,
+          3334.941
+        ],
+        [
+          3340.348,
+          3342.124
+        ],
+        [
+          3398.865,
+          3401.11
+        ],
+        [
+          3430.633,
+          3432.734
+        ],
+        [
+          3482.723,
+          3485.489
+        ],
+        [
+          3488.111,
+          3491.264
+        ],
+        [
+          3493.98,
+          3496.239
+        ],
+        [
+          3497.325,
+          3500.496
+        ],
+        [
+          3515.482,
+          3517.728
+        ],
+        [
+          3518.058,
+          3520.059
+        ],
+        [
+          3521.793,
+          3524.527
+        ],
+        [
+          3530.319,
+          3532.972
+        ],
+        [
+          3541.45,
+          3545.902
+        ],
+        [
+          3546.286,
+          3548.641
+        ],
+        [
+          3549.02,
+          3551.828
+        ],
+        [
+          3556.291,
+          3559.294
+        ],
+        [
+          3574.438,
+          3580.128
+        ],
+        [
+          3602.94,
+          3622.17
+        ],
+        [
+          3628.727,
+          3631.235
+        ],
+        [
+          3632.537,
+          3635.026
+        ],
+        [
+          3636.332,
+          3639.473
+        ],
+        [
+          3642.207,
+          3644.364
+        ],
+        [
+          3648.921,
+          3651.787
+        ],
+        [
+          3653.461,
+          3661.653
+        ],
+        [
+          3674.262,
+          3677.109
+        ],
+        [
+          3681.822,
+          3684.546
+        ],
+        [
+          3687.358,
+          3689.308
+        ],
+        [
+          3692.555,
+          3709.67
+        ],
+        [
+          3710.92,
+          3712.719
+        ],
+        [
+          3716.528,
+          3758.551
+        ],
+        [
+          3764.645,
+          3766.33
+        ],
+        [
+          3777.571,
+          3781.646
+        ],
+        [
+          3781.989,
+          3787.617
+        ],
+        [
+          3809.909,
+          3813.1
+        ],
+        [
+          3832.687,
+          3838.704
+        ],
+        [
+          3839.575,
+          3844.393
+        ],
+        [
+          3879.054,
+          3887.927
+        ],
+        [
+          3888.839,
+          3891.685
+        ],
+        [
+          3924.648,
+          3929.47
+        ],
+        [
+          3931.975,
+          3935.14
+        ],
+        [
+          3939.629,
+          3943.786
+        ],
+        [
+          3946.156,
+          3948.611
+        ],
+        [
+          3953.245,
+          3954.92
+        ],
+        [
+          3965.016,
+          3967.555
+        ],
+        [
+          3968.234,
+          3969.954
+        ],
+        [
+          3977.783,
+          3984.5
+        ],
+        [
+          3985.862,
+          3995.851
+        ],
+        [
+          4011.847,
+          4015.287
+        ],
+        [
+          4031.86,
+          4036.401
+        ],
+        [
+          4046.669,
+          4062.652
+        ],
+        [
+          4090.966,
+          4096.882
+        ],
+        [
+          4097.957,
+          4099.81
+        ],
+        [
+          4100.733,
+          4104.157
+        ],
+        [
+          4108.054,
+          4116.881
+        ],
+        [
+          4124.127,
+          4127.274
+        ],
+        [
+          4133.114,
+          4137.004
+        ],
+        [
+          4139.403,
+          4141.913
+        ],
+        [
+          4144.775,
+          4147.95
+        ],
+        [
+          4154.52,
+          4160.222
+        ],
+        [
+          4160.898,
+          4177.544
+        ],
+        [
+          4178.257,
+          4191.746
+        ],
+        [
+          4199.474,
+          4202.914
+        ],
+        [
+          4211.907,
+          4216.708
+        ],
+        [
+          4219.439,
+          4226.599
+        ],
+        [
+          4230.179,
+          4234.914
+        ],
+        [
+          4247.728,
+          4250.811
+        ],
+        [
+          4254.717,
+          4259.284
+        ],
+        [
+          4281.689,
+          4284.918
+        ],
+        [
+          4304.759,
+          4310.387
+        ],
+        [
+          4311.257,
+          4317.196
+        ],
+        [
+          4351.027,
+          4359.641
+        ],
+        [
+          4360.472,
+          4363.347
+        ],
+        [
+          4389.077,
+          4401.808
+        ],
+        [
+          4403.749,
+          4406.871
+        ],
+        [
+          4413.791,
+          4418.193
+        ],
+        [
+          4432.009,
+          4434.307
+        ],
+        [
+          4448.894,
+          4451.12
+        ],
+        [
+          4464.118,
+          4465.843
+        ],
+        [
+          4481.62,
+          4483.5
+        ],
+        [
+          4490.47,
+          4492.915
+        ],
+        [
+          4493.36,
+          4495.085
+        ],
+        [
+          4518.534,
+          4521.733
+        ],
+        [
+          4541.418,
+          4544.987
+        ],
+        [
+          4548.157,
+          4549.986
+        ],
+        [
+          4551.675,
+          4553.4
+        ],
+        [
+          4557.875,
+          4563.463
+        ],
+        [
+          4585.856,
+          4589.11
+        ],
+        [
+          4608.378,
+          4613.043
+        ],
+        [
+          4613.966,
+          4618.597
+        ],
+        [
+          4619.353,
+          4621.182
+        ],
+        [
+          4622.158,
+          4624.35
+        ],
+        [
+          4629.239,
+          4631.356
+        ],
+        [
+          4649.952,
+          4653.306
+        ],
+        [
+          4661.597,
+          4664.942
+        ],
+        [
+          4672.543,
+          4674.245
+        ],
+        [
+          4708.367,
+          4710
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-kb:28",
+        "id": "4-1",
+        "label": "4"
+      }
+    },
+    {
+      "id": "A2.1-s4-l04",
+      "level": "A2.1",
+      "title": "Choisir la terminaison après ein, eine ou einen",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l04.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 1591.02,
+      "mediaStart": 4710,
+      "mediaEnd": 6880,
+      "sourceStart": 4710,
+      "sourceEnd": 6880,
+      "sourceSegments": [
+        [
+          4710,
+          6880
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-kb",
+          "start": 28,
+          "end": 29,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-kb",
+          "page": 28,
+          "time": 4710
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Ich hätte gern einen milden Käse.",
+          "fr": "Je voudrais un fromage doux.",
+          "ar": "أودّ جبنًا خفيف النكهة.",
+          "key": "a21-kb:28",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l04-1.mp3",
+          "words": [
+            [
+              0,
+              500,
+              "Ich"
+            ],
+            [
+              500,
+              860,
+              "hätte"
+            ],
+            [
+              860,
+              1180,
+              "gern"
+            ],
+            [
+              1180,
+              1560,
+              "einen"
+            ],
+            [
+              1560,
+              2160,
+              "milden"
+            ],
+            [
+              2160,
+              2580,
+              "Käse"
+            ]
+          ]
+        },
+        {
+          "text": "Das ist eine fettarme Milch.",
+          "fr": "C’est du lait allégé.",
+          "ar": "هذا حليب قليل الدسم.",
+          "key": "a21-kb:28",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l04-2.mp3",
+          "words": [
+            [
+              0,
+              540,
+              "Das"
+            ],
+            [
+              540,
+              900,
+              "ist"
+            ],
+            [
+              900,
+              1200,
+              "eine"
+            ],
+            [
+              1200,
+              1880,
+              "fettarme"
+            ],
+            [
+              1880,
+              2360,
+              "Milch"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Compare ein milder Käse avec einen milden Käse. À l’accusatif masculin, on entend -en sur l’article et l’adjectif.",
+        "ar": "قارن «ein milder Käse» مع «einen milden Käse». في الأكوزاتيف المذكر، تنتهي الأداة والصفة بـ «en»."
+      },
+      "silenceSkips": [
+        [
+          4712.763,
+          4722.102
+        ],
+        [
+          4722.532,
+          4724.452
+        ],
+        [
+          4729.86,
+          4731.934
+        ],
+        [
+          4747.86,
+          4750.949
+        ],
+        [
+          4751.281,
+          4764.764
+        ],
+        [
+          4772.669,
+          4774.811
+        ],
+        [
+          4782.89,
+          4785.49
+        ],
+        [
+          4787.349,
+          4789.555
+        ],
+        [
+          4794.894,
+          4796.706
+        ],
+        [
+          4836.208,
+          4839.215
+        ],
+        [
+          4882.098,
+          4885.11
+        ],
+        [
+          4902.774,
+          4907.16
+        ],
+        [
+          4909.762,
+          4913.873
+        ],
+        [
+          4916.811,
+          4929.488
+        ],
+        [
+          4939.982,
+          4942.119
+        ],
+        [
+          4958.419,
+          4965.244
+        ],
+        [
+          4973.033,
+          4977.232
+        ],
+        [
+          5015.164,
+          5016.893
+        ],
+        [
+          5098.729,
+          5100.517
+        ],
+        [
+          5136.538,
+          5138.966
+        ],
+        [
+          5189.414,
+          5191.945
+        ],
+        [
+          5261.294,
+          5263.252
+        ],
+        [
+          5274.458,
+          5277.437
+        ],
+        [
+          5278.216,
+          5280.909
+        ],
+        [
+          5281.741,
+          5288.969
+        ],
+        [
+          5295.043,
+          5303.778
+        ],
+        [
+          5305.53,
+          5307.801
+        ],
+        [
+          5324.692,
+          5326.53
+        ],
+        [
+          5328.462,
+          5330.835
+        ],
+        [
+          5355.283,
+          5356.992
+        ],
+        [
+          5375.09,
+          5378.014
+        ],
+        [
+          5424.22,
+          5426.596
+        ],
+        [
+          5434.134,
+          5442.269
+        ],
+        [
+          5458.836,
+          5468.856
+        ],
+        [
+          5494.267,
+          5497.127
+        ],
+        [
+          5522.448,
+          5524.155
+        ],
+        [
+          5554.611,
+          5556.616
+        ],
+        [
+          5585.048,
+          5589.886
+        ],
+        [
+          5594.475,
+          5596.529
+        ],
+        [
+          5622.883,
+          5628.002
+        ],
+        [
+          5650.524,
+          5653.218
+        ],
+        [
+          5676.581,
+          5681.174
+        ],
+        [
+          5692.934,
+          5702.984
+        ],
+        [
+          5703.696,
+          5707.329
+        ],
+        [
+          5720.007,
+          5724.864
+        ],
+        [
+          5745.933,
+          5747.653
+        ],
+        [
+          5752.908,
+          5754.917
+        ],
+        [
+          5755.636,
+          5757.743
+        ],
+        [
+          5779.253,
+          5780.944
+        ],
+        [
+          5803.022,
+          5805.976
+        ],
+        [
+          5831.651,
+          5834.873
+        ],
+        [
+          5840.848,
+          5844.402
+        ],
+        [
+          5848.429,
+          5850.768
+        ],
+        [
+          5863.503,
+          5867.113
+        ],
+        [
+          5965.968,
+          5968.356
+        ],
+        [
+          5972.876,
+          5982.794
+        ],
+        [
+          6008.918,
+          6011.443
+        ],
+        [
+          6015.014,
+          6016.937
+        ],
+        [
+          6019.295,
+          6022.1
+        ],
+        [
+          6023.765,
+          6025.946
+        ],
+        [
+          6028.29,
+          6032.439
+        ],
+        [
+          6033.352,
+          6036.224
+        ],
+        [
+          6037.08,
+          6039.443
+        ],
+        [
+          6040.321,
+          6042.801
+        ],
+        [
+          6046.229,
+          6052.456
+        ],
+        [
+          6056.073,
+          6059.037
+        ],
+        [
+          6060.409,
+          6064.912
+        ],
+        [
+          6074.014,
+          6077.915
+        ],
+        [
+          6078.277,
+          6080.34
+        ],
+        [
+          6084.747,
+          6092.512
+        ],
+        [
+          6112.733,
+          6114.548
+        ],
+        [
+          6115.733,
+          6119.504
+        ],
+        [
+          6123.509,
+          6127.176
+        ],
+        [
+          6130.559,
+          6136.801
+        ],
+        [
+          6137.714,
+          6144.558
+        ],
+        [
+          6146.596,
+          6149.07
+        ],
+        [
+          6158.244,
+          6176.913
+        ],
+        [
+          6190.298,
+          6195.434
+        ],
+        [
+          6197.11,
+          6212.892
+        ],
+        [
+          6215.654,
+          6224.356
+        ],
+        [
+          6225.195,
+          6230.989
+        ],
+        [
+          6232.041,
+          6234.398
+        ],
+        [
+          6236.882,
+          6241.257
+        ],
+        [
+          6244.87,
+          6249.549
+        ],
+        [
+          6256.78,
+          6258.718
+        ],
+        [
+          6266.365,
+          6268.379
+        ],
+        [
+          6273.719,
+          6281.404
+        ],
+        [
+          6282.089,
+          6287.183
+        ],
+        [
+          6296.953,
+          6299.766
+        ],
+        [
+          6303.385,
+          6307.921
+        ],
+        [
+          6316.498,
+          6321.79
+        ],
+        [
+          6329.786,
+          6334.485
+        ],
+        [
+          6338.343,
+          6340.284
+        ],
+        [
+          6343.791,
+          6345.471
+        ],
+        [
+          6346.59,
+          6351.882
+        ],
+        [
+          6364.696,
+          6367.567
+        ],
+        [
+          6368.851,
+          6371.872
+        ],
+        [
+          6389.296,
+          6391.989
+        ],
+        [
+          6392.904,
+          6394.691
+        ],
+        [
+          6395.021,
+          6397.063
+        ],
+        [
+          6399.712,
+          6402.49
+        ],
+        [
+          6408.032,
+          6411.979
+        ],
+        [
+          6415.628,
+          6419.329
+        ],
+        [
+          6423.756,
+          6426.129
+        ],
+        [
+          6433.487,
+          6441.99
+        ],
+        [
+          6455.382,
+          6457.972
+        ],
+        [
+          6463.917,
+          6472.285
+        ],
+        [
+          6498.016,
+          6501.917
+        ],
+        [
+          6514.253,
+          6527.23
+        ],
+        [
+          6536.51,
+          6538.616
+        ],
+        [
+          6539.722,
+          6541.975
+        ],
+        [
+          6542.905,
+          6544.83
+        ],
+        [
+          6548.555,
+          6554.746
+        ],
+        [
+          6567.542,
+          6569.231
+        ],
+        [
+          6580.637,
+          6585.576
+        ],
+        [
+          6589.577,
+          6608.391
+        ],
+        [
+          6613.749,
+          6616.131
+        ],
+        [
+          6636.981,
+          6647.637
+        ],
+        [
+          6648.512,
+          6653.214
+        ],
+        [
+          6661.795,
+          6666.408
+        ],
+        [
+          6730.167,
+          6732.179
+        ],
+        [
+          6755.914,
+          6758.388
+        ],
+        [
+          6766.262,
+          6768.632
+        ],
+        [
+          6781.043,
+          6782.826
+        ],
+        [
+          6825.893,
+          6833.56
+        ],
+        [
+          6835.422,
+          6856.281
+        ],
+        [
+          6858.684,
+          6870.605
+        ],
+        [
+          6872.025,
+          6875.432
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-kb:28",
+        "id": "5-2",
+        "label": "5"
+      }
+    },
+    {
+      "id": "A2.1-s4-l05",
+      "level": "A2.1",
+      "title": "Comprendre une conversation après les courses",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l05.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 712.02,
+      "mediaStart": 6880,
+      "mediaEnd": 7720,
+      "sourceStart": 6880,
+      "sourceEnd": 7720,
+      "sourceSegments": [
+        [
+          6880,
+          7720
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-kb",
+          "start": 29,
+          "end": 29,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-kb",
+          "page": 29,
+          "time": 6880
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Warum hast du so viel eingekauft?",
+          "fr": "Pourquoi as-tu acheté autant ?",
+          "ar": "لماذا اشتريت كل هذه الأشياء؟",
+          "key": "a21-kb:29",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l05-1.mp3",
+          "words": [
+            [
+              0,
+              740,
+              "Warum"
+            ],
+            [
+              740,
+              1080,
+              "hast"
+            ],
+            [
+              1080,
+              1220,
+              "du"
+            ],
+            [
+              1220,
+              1500,
+              "so"
+            ],
+            [
+              1500,
+              1820,
+              "viel"
+            ],
+            [
+              1820,
+              2680,
+              "eingekauft"
+            ]
+          ]
+        },
+        {
+          "text": "Ich habe zu viel gekauft.",
+          "fr": "J’en ai trop acheté.",
+          "ar": "اشتريت أكثر من اللازم.",
+          "key": "a21-kb:29",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l05-2.mp3",
+          "words": [
+            [
+              0,
+              500,
+              "Ich"
+            ],
+            [
+              500,
+              840,
+              "habe"
+            ],
+            [
+              840,
+              1140,
+              "zu"
+            ],
+            [
+              1140,
+              1460,
+              "viel"
+            ],
+            [
+              1460,
+              2160,
+              "gekauft"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Repère l’achat prévu et l’achat réel. Pour raconter ce qui s’est passé, on utilise eingekauft avec haben.",
+        "ar": "ميّز بين ما كان مقرّرًا شراؤه وما تم شراؤه. لسرد ما حدث نستخدم «eingekauft» مع «haben»."
+      },
+      "silenceSkips": [
+        [
+          6964.936,
+          6967.08
+        ],
+        [
+          7045.56,
+          7055.983
+        ],
+        [
+          7058.022,
+          7061.157
+        ],
+        [
+          7120.104,
+          7122.608
+        ],
+        [
+          7137.843,
+          7141.03
+        ],
+        [
+          7144.262,
+          7146.031
+        ],
+        [
+          7151.583,
+          7154.536
+        ],
+        [
+          7156.829,
+          7158.576
+        ],
+        [
+          7163.59,
+          7168.824
+        ],
+        [
+          7170.823,
+          7173.881
+        ],
+        [
+          7232.859,
+          7235.367
+        ],
+        [
+          7250.62,
+          7252.6
+        ],
+        [
+          7253.677,
+          7256.142
+        ],
+        [
+          7270.511,
+          7272.847
+        ],
+        [
+          7279.158,
+          7282.069
+        ],
+        [
+          7283.001,
+          7287.162
+        ],
+        [
+          7289.423,
+          7291.724
+        ],
+        [
+          7352.802,
+          7354.669
+        ],
+        [
+          7379.723,
+          7382.662
+        ],
+        [
+          7394.459,
+          7396.162
+        ],
+        [
+          7397.145,
+          7399.226
+        ],
+        [
+          7408.766,
+          7410.44
+        ],
+        [
+          7439.937,
+          7447.366
+        ],
+        [
+          7452.276,
+          7454.392
+        ],
+        [
+          7460.363,
+          7462.389
+        ],
+        [
+          7477.495,
+          7480.392
+        ],
+        [
+          7483.711,
+          7485.94
+        ],
+        [
+          7498.801,
+          7501.708
+        ],
+        [
+          7521.327,
+          7523.364
+        ],
+        [
+          7525.465,
+          7527.786
+        ],
+        [
+          7535.446,
+          7537.336
+        ],
+        [
+          7544.319,
+          7550.898
+        ],
+        [
+          7561.683,
+          7567.982
+        ],
+        [
+          7573.825,
+          7581.21
+        ],
+        [
+          7594.032,
+          7599.094
+        ],
+        [
+          7604.746,
+          7607.081
+        ],
+        [
+          7624.013,
+          7629.133
+        ],
+        [
+          7690.853,
+          7693.068
+        ],
+        [
+          7717.946,
+          7720
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-kb:29",
+        "id": "8-2",
+        "label": "8"
+      }
+    },
+    {
+      "id": "A2.1-s4-l06",
+      "level": "A2.1",
+      "title": "Compléter les adjectifs dans le cahier",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l06.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 1162.38,
+      "mediaStart": 7720,
+      "mediaEnd": 9735,
+      "sourceStart": 7720,
+      "sourceEnd": 9735,
+      "sourceSegments": [
+        [
+          7720,
+          9735
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-ab",
+          "start": 31,
+          "end": 32,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-ab",
+          "page": 31,
+          "time": 7720
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Das ist ein weicher Käse.",
+          "fr": "C’est un fromage à pâte molle.",
+          "ar": "هذا جبن طريّ.",
+          "key": "a21-ab:31",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l06-1.mp3",
+          "words": [
+            [
+              0,
+              520,
+              "Das"
+            ],
+            [
+              520,
+              900,
+              "ist"
+            ],
+            [
+              900,
+              1040,
+              "ein"
+            ],
+            [
+              1040,
+              1420,
+              "weicher"
+            ],
+            [
+              1420,
+              1920,
+              "Käse"
+            ]
+          ]
+        },
+        {
+          "text": "Das ist kein harter Käse.",
+          "fr": "Ce n’est pas du fromage à pâte dure.",
+          "ar": "هذا ليس جبنًا قاسيًا.",
+          "key": "a21-ab:31",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l06-2.mp3",
+          "words": [
+            [
+              0,
+              520,
+              "Das"
+            ],
+            [
+              520,
+              840,
+              "ist"
+            ],
+            [
+              840,
+              1120,
+              "kein"
+            ],
+            [
+              1120,
+              1640,
+              "harter"
+            ],
+            [
+              1640,
+              2100,
+              "Käse"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Lis le nom et l’article avant de choisir la terminaison. Compare ein weicher Käse et kein harter Käse.",
+        "ar": "اقرأ الاسم وأداته قبل اختيار نهاية الصفة. قارن بين اسمين مع «ein» و«kein»."
+      },
+      "silenceSkips": [
+        [
+          7721.093,
+          7723.026
+        ],
+        [
+          7756.201,
+          7764.53
+        ],
+        [
+          7783.532,
+          7785.247
+        ],
+        [
+          7790.012,
+          7793.049
+        ],
+        [
+          7813.022,
+          7821.525
+        ],
+        [
+          7827.16,
+          7831.288
+        ],
+        [
+          7835.179,
+          7837.853
+        ],
+        [
+          7854.515,
+          7857.368
+        ],
+        [
+          7865.916,
+          7869.972
+        ],
+        [
+          7922.255,
+          7923.95
+        ],
+        [
+          7936.143,
+          7939.029
+        ],
+        [
+          7947.766,
+          7951.464
+        ],
+        [
+          7951.904,
+          7957.964
+        ],
+        [
+          7965.201,
+          7972.904
+        ],
+        [
+          7978.958,
+          7987.846
+        ],
+        [
+          7990.877,
+          7992.776
+        ],
+        [
+          7996.979,
+          8002.672
+        ],
+        [
+          8003.063,
+          8006.0
+        ],
+        [
+          8010.588,
+          8013.191
+        ],
+        [
+          8016.903,
+          8020.44
+        ],
+        [
+          8023.356,
+          8025.147
+        ],
+        [
+          8036.836,
+          8039.714
+        ],
+        [
+          8040.734,
+          8042.985
+        ],
+        [
+          8043.926,
+          8045.754
+        ],
+        [
+          8046.447,
+          8049.698
+        ],
+        [
+          8053.769,
+          8055.478
+        ],
+        [
+          8066.969,
+          8075.956
+        ],
+        [
+          8076.664,
+          8079.925
+        ],
+        [
+          8081.624,
+          8085.079
+        ],
+        [
+          8095.029,
+          8098.663
+        ],
+        [
+          8103.64,
+          8107.497
+        ],
+        [
+          8113.709,
+          8115.519
+        ],
+        [
+          8119.676,
+          8123.457
+        ],
+        [
+          8123.836,
+          8129.099
+        ],
+        [
+          8129.977,
+          8132.021
+        ],
+        [
+          8132.354,
+          8143.766
+        ],
+        [
+          8151.327,
+          8153.58
+        ],
+        [
+          8156.27,
+          8177.463
+        ],
+        [
+          8180.177,
+          8182.514
+        ],
+        [
+          8183.179,
+          8209.068
+        ],
+        [
+          8242.779,
+          8247.226
+        ],
+        [
+          8248.098,
+          8253.928
+        ],
+        [
+          8254.26,
+          8290.524
+        ],
+        [
+          8292.811,
+          8297.823
+        ],
+        [
+          8301.031,
+          8316.468
+        ],
+        [
+          8321.107,
+          8323.753
+        ],
+        [
+          8383.536,
+          8386.9
+        ],
+        [
+          8398.402,
+          8400.222
+        ],
+        [
+          8404.833,
+          8406.935
+        ],
+        [
+          8410.004,
+          8417.926
+        ],
+        [
+          8439.423,
+          8441.393
+        ],
+        [
+          8458.193,
+          8461.202
+        ],
+        [
+          8485.904,
+          8488.119
+        ],
+        [
+          8528.293,
+          8537.609
+        ],
+        [
+          8599.709,
+          8602.972
+        ],
+        [
+          8631.556,
+          8635.085
+        ],
+        [
+          8638.242,
+          8777.7
+        ],
+        [
+          8778.433,
+          8781.653
+        ],
+        [
+          8783.314,
+          8785.16
+        ],
+        [
+          8785.819,
+          9033.324
+        ],
+        [
+          9040.349,
+          9045.233
+        ],
+        [
+          9047.93,
+          9049.842
+        ],
+        [
+          9088.91,
+          9091.181
+        ],
+        [
+          9092.492,
+          9096.383
+        ],
+        [
+          9105.656,
+          9111.053
+        ],
+        [
+          9113.057,
+          9116.692
+        ],
+        [
+          9118.098,
+          9123.018
+        ],
+        [
+          9147.517,
+          9149.632
+        ],
+        [
+          9150.347,
+          9157.628
+        ],
+        [
+          9158.692,
+          9163.225
+        ],
+        [
+          9164.054,
+          9166.303
+        ],
+        [
+          9185.155,
+          9188.608
+        ],
+        [
+          9389.147,
+          9390.933
+        ],
+        [
+          9391.874,
+          9394.167
+        ],
+        [
+          9396.015,
+          9397.83
+        ],
+        [
+          9401.868,
+          9407.418
+        ],
+        [
+          9415.378,
+          9420.306
+        ],
+        [
+          9430.964,
+          9433.235
+        ],
+        [
+          9433.566,
+          9439.159
+        ],
+        [
+          9476.326,
+          9479.342
+        ],
+        [
+          9514.863,
+          9516.612
+        ],
+        [
+          9538.535,
+          9543.697
+        ],
+        [
+          9577.524,
+          9580.84
+        ],
+        [
+          9593.366,
+          9595.612
+        ],
+        [
+          9596.732,
+          9602.273
+        ],
+        [
+          9607.894,
+          9643.256
+        ],
+        [
+          9643.912,
+          9646.575
+        ],
+        [
+          9647.952,
+          9651.107
+        ],
+        [
+          9652.737,
+          9655.156
+        ],
+        [
+          9679.587,
+          9681.427
+        ],
+        [
+          9686.958,
+          9694.555
+        ],
+        [
+          9704.337,
+          9711.47
+        ],
+        [
+          9728.337,
+          9731.092
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-ab:32",
+        "id": "5-0",
+        "label": "5"
+      }
+    },
+    {
+      "id": "A2.1-s4-l07",
+      "level": "A2.1",
+      "title": "Décrire ce qu’il reste dans le réfrigérateur",
+      "topic": "food",
+      "topics": [
+        "food"
+      ],
+      "unit": 2,
+      "session": "A2.1-s4",
+      "kind": "video",
+      "mediaUrl": "/assets/audio/formation/a21-s4/seance-4.mp4",
+      "poster": "/assets/audio/formation/a21-s4/A2.1-s4-l07.webp",
+      "duration": 10558.571,
+      "effectiveDuration": 484.86,
+      "mediaStart": 9735,
+      "mediaEnd": 10557,
+      "sourceStart": 9735,
+      "sourceEnd": 10557,
+      "sourceSegments": [
+        [
+          9735,
+          10557
+        ]
+      ],
+      "refs": [
+        {
+          "book": "a21-ab",
+          "start": 32,
+          "end": 32,
+          "purpose": "Dans la leçon"
+        }
+      ],
+      "pageCues": [
+        {
+          "book": "a21-ab",
+          "page": 32,
+          "time": 9735
+        }
+      ],
+      "narratedScenes": [],
+      "interactiveModels": [
+        {
+          "text": "Wir haben noch einen kleinen Joghurt.",
+          "fr": "Il nous reste un petit yaourt.",
+          "ar": "ما زالت لدينا علبة زبادي صغيرة.",
+          "key": "a21-ab:32",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l07-1.mp3",
+          "words": [
+            [
+              0,
+              560,
+              "Wir"
+            ],
+            [
+              560,
+              860,
+              "haben"
+            ],
+            [
+              860,
+              1180,
+              "noch"
+            ],
+            [
+              1180,
+              1440,
+              "einen"
+            ],
+            [
+              1440,
+              1900,
+              "kleinen"
+            ],
+            [
+              1900,
+              2640,
+              "Joghurt"
+            ]
+          ]
+        },
+        {
+          "text": "Wir haben noch eine grüne Paprika.",
+          "fr": "Il nous reste un poivron vert.",
+          "ar": "ما زالت لدينا حبة فلفل أخضر.",
+          "key": "a21-ab:32",
+          "voice": "female",
+          "src": "/assets/audio/formation/a21-s4/A2.1-s4-l07-2.mp3",
+          "words": [
+            [
+              0,
+              520,
+              "Wir"
+            ],
+            [
+              520,
+              820,
+              "haben"
+            ],
+            [
+              820,
+              1160,
+              "noch"
+            ],
+            [
+              1160,
+              1380,
+              "eine"
+            ],
+            [
+              1380,
+              1820,
+              "grüne"
+            ],
+            [
+              1820,
+              2460,
+              "Paprika"
+            ]
+          ]
+        }
+      ],
+      "guidedExplanation": {
+        "fr": "Avec haben, ce que tu as est à l’accusatif. Essaie un nom masculin, puis un nom féminin.",
+        "ar": "مع «haben»، يأتي الاسم الذي يدلّ على ما تملكه في الأكوزاتيف. جرّب اسمًا مذكرًا ثم اسمًا مؤنثًا."
+      },
+      "silenceSkips": [
+        [
+          9736.444,
+          9742.394
+        ],
+        [
+          9749.674,
+          9763.756
+        ],
+        [
+          9769.419,
+          9772.032
+        ],
+        [
+          9777.61,
+          9779.768
+        ],
+        [
+          9786.666,
+          9788.642
+        ],
+        [
+          9796.558,
+          9798.464
+        ],
+        [
+          9803.988,
+          9806.935
+        ],
+        [
+          9815.637,
+          9840.223
+        ],
+        [
+          9840.79,
+          9845.494
+        ],
+        [
+          9845.935,
+          9852.359
+        ],
+        [
+          9852.689,
+          9857.081
+        ],
+        [
+          9858.189,
+          9889.288
+        ],
+        [
+          9895.225,
+          9898.549
+        ],
+        [
+          9922.015,
+          9935.857
+        ],
+        [
+          9937.894,
+          9965.474
+        ],
+        [
+          9965.923,
+          10076.308
+        ],
+        [
+          10078.681,
+          10088.868
+        ],
+        [
+          10092.306,
+          10094.947
+        ],
+        [
+          10144.476,
+          10146.492
+        ],
+        [
+          10154.953,
+          10156.984
+        ],
+        [
+          10163.338,
+          10166.456
+        ],
+        [
+          10172.95,
+          10177.089
+        ],
+        [
+          10183.186,
+          10185.04
+        ],
+        [
+          10190.655,
+          10193.365
+        ],
+        [
+          10194.03,
+          10200.067
+        ],
+        [
+          10229.084,
+          10231.498
+        ],
+        [
+          10237.372,
+          10239.328
+        ],
+        [
+          10244.517,
+          10248.828
+        ],
+        [
+          10250.645,
+          10255.74
+        ],
+        [
+          10264.218,
+          10266.07
+        ],
+        [
+          10335.139,
+          10337.5
+        ],
+        [
+          10378.126,
+          10382.866
+        ],
+        [
+          10387.069,
+          10390.103
+        ],
+        [
+          10390.436,
+          10397.229
+        ],
+        [
+          10418.078,
+          10420.292
+        ],
+        [
+          10428.63,
+          10430.622
+        ],
+        [
+          10435.367,
+          10438.91
+        ],
+        [
+          10458.867,
+          10460.637
+        ],
+        [
+          10554.631,
+          10557
+        ]
+      ],
+      "narratedExercise": {
+        "key": "a21-ab:32",
+        "id": "9-4",
+        "label": "9"
+      }
+    }
+  ]
+}

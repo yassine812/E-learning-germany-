@@ -1,0 +1,98 @@
+{
+  "A1.1-s3-l01": {
+    "exercise": ["a11-kb:9", "2-1", "2a", [0.075, 0.5]],
+    "trackLabel": "1.03 · Exercice 2a",
+    "meanings": {
+      "Und wer bist du?": ["Et toi, qui es-tu ?", "وَأَنْتَ، مَنْ أَنْتَ؟"],
+      "Wie heißt du?": ["Comment tu t’appelles ?", "مَا اسْمُكَ؟"],
+      "Ich heiße Lea.": ["Je m’appelle Léa.", "اِسْمِي لِيَا."],
+      "Woher kommst du?": ["Tu viens d’où ?", "مِنْ أَيْنَ أَنْتَ؟"],
+      "Ich komme aus Tunesien.": ["Je viens de Tunisie.", "أَنَا مِنْ تُونِس."],
+      "Wo wohnst du?": ["Où est-ce que tu habites ?", "أَيْنَ تَسْكُنُ؟"],
+      "Ich wohne in Sfax.": ["J’habite à Sfax.", "أَسْكُنُ فِي صَفَاقِس."],
+      "Ich bin Ben.": ["Je suis Ben.", "أَنَا بِنْ."]
+    },
+    "segments": [
+      ["explain", "Maya", "On va apprendre trois phrases pour se présenter. Commence par ton prénom. Ensuite, dis de quel pays tu viens. Pour finir, dis où tu habites.", "سَنَتَعَلَّمُ ثَلَاثَ جُمَلٍ لِلتَّعْرِيفِ بِأَنْفُسِنَا. أَوَّلًا، قُلْ اسْمَكَ. بَعْدَهَا، قُلْ مِنْ أَيِّ بَلَدٍ أَنْتَ. وَفِي النِّهَايَةِ، قُلْ أَيْنَ تَسْكُنُ.", "Prénom · pays · ville"],
+      ["explain", "Maya", "Ouvre la page neuf. Repère la question écrite en gras. Elle invite l’autre personne à se présenter. Tu vas l’entendre en allemand.", "اِفْتَحْ صَفْحَةَ رَقْمِ تِسْعَة. اِبْحَثْ عَنِ السُّؤَالِ بِالْخَطِّ الْعَرِيض. هُوَ طَلَبٌ لِلتَّعْرِيفِ بِالنَّفْس. سَتَسْمَعُهُ الْآنَ بِالْأَلْمَانِيَّة.", "Page 9 · demander qui parle"],
+      ["pdf", "Ben", "Und wer bist du?", "", ""],
+      ["demo", "Maya", "Regardons les trois questions une par une. La première demande seulement le prénom.", "سَنَأْخُذُ الْأَسْئِلَةَ الثَّلَاثَةَ وَاحِدًا وَاحِدًا. السُّؤَالُ الْأَوَّلُ عَنِ الاِسْمِ فَقَط.", "1 · Le prénom"],
+      ["listen", "Ben", "Wie heißt du?", "", ""],
+      ["listen", "Lea", "Ich heiße Lea.", "", ""],
+      ["demo", "Maya", "Dans la réponse de Léa, les deux premiers mots veulent dire « je m’appelle ». Garde ces deux mots et remplace Léa par ton prénom.", "فِي جَوَابِ لِيَا، أَوَّلُ كَلِمَتَيْنِ تَعْنِيَانِ «اِسْمِي». اسْتَعْمِلْهُمَا كَمَا هُمَا. ثُمَّ ضَعْ اسْمَكَ مَكَانَ لِيَا.", "Ich heiße + prénom"],
+      ["demo", "Maya", "La deuxième question demande de quel pays ou de quelle ville tu viens. Écoute la question, puis la réponse de Ben.", "السُّؤَالُ الثَّانِي عَنِ الْمَكَانِ الَّذِي أَتَيْتَ مِنْهُ. اِسْتَمِعْ إِلَى السُّؤَال. ثُمَّ اِسْتَمِعْ إِلَى جَوَابِ بِنْ.", "2 · Le pays d’origine"],
+      ["listen", "Lea", "Woher kommst du?", "", ""],
+      ["listen", "Ben", "Ich komme aus Tunesien.", "", ""],
+      ["demo", "Maya", "La troisième question parle de ton logement actuel. Le pays d’origine et la ville où tu habites sont deux informations différentes. Écoute comment Ben dit qu’il vit à Sfax.", "السُّؤَالُ الثَّالِثُ عَنْ مَكَانِ سَكَنِكَ الْآنَ. بَلَدُكَ الْأَصْلِيُّ شَيْء. وَالْمَدِينَةُ الَّتِي تَسْكُنُ فِيهَا الْآنَ شَيْءٌ آخَر. اِسْتَمِعْ إِلَى بِنْ، وَهُوَ يَقُولُ إِنَّهُ يَسْكُنُ فِي صَفَاقِس.", "3 · La ville où tu habites"],
+      ["listen", "Lea", "Wo wohnst du?", "", ""],
+      ["listen", "Ben", "Ich wohne in Sfax.", "", ""],
+      ["practice", "Maya", "À toi. Donne ton prénom, ton pays et ta ville. Fais trois phrases courtes. Puis réécoute les exemples et vérifie les mots qui précèdent chaque information.", "الْآنَ دَوْرُكَ. قُلْ اسْمَكَ، وَبَلَدَكَ، وَمَدِينَتَكَ. اِسْتَعْمِلْ ثَلَاثَ جُمَلٍ قَصِيرَة. ثُمَّ اسْتَمِعْ مَرَّةً أُخْرَى، وَانْتَبِهْ إِلَى الْكَلِمَاتِ قَبْلَ كُلِّ مَعْلُومَة.", "À toi · trois phrases", 10],
+      ["slow", "Lea", "Ich heiße Lea.", "", ""],
+      ["slow", "Ben", "Ich komme aus Tunesien.", "", ""],
+      ["slow", "Ben", "Ich wohne in Sfax.", "", ""],
+      ["practice", "Maya", "Dans la piste du manuel, un prénom peut aussi venir après la formule qui veut dire « je suis ». Écoute l’exemple de Ben. Dans l’exercice, cherche le prénom qui vient juste après une de ces deux formules.", "فِي تَسْجِيلِ الْكِتَاب، قَدْ تَسْمَعُ صِيغَةً أُخْرَى. مَعْنَاهَا «أَنَا». اِسْتَمِعْ إِلَى مِثَالِ بِنْ. فِي التَّمْرِين، رَكِّزْ عَلَى الاِسْمِ بَعْدَ إِحْدَى الصِّيغَتَيْن.", "Ich heiße … ou Ich bin …"],
+      ["slow", "Ben", "Ich bin Ben.", "", ""],
+      ["exercise", "Maya", "Maintenant, exercice deux a. Regarde les deux photos, puis écoute la vraie piste du manuel. Après chaque présentation, repère le prénom. À la fin, réponds pour les deux photos.", "الْآنَ، التَّمْرِينُ الثَّانِي أَلِف. اُنْظُرْ إِلَى الصُّورَتَيْن. ثُمَّ اسْتَمِعْ إِلَى تَسْجِيلِ الْكِتَاب. بَعْدَ كُلِّ تَعْرِيفٍ بِالنَّفْس، حَدِّدِ الاِسْمَ الَّذِي سَمِعْتَهُ. وَفِي النِّهَايَةِ، أَجِبْ عَنِ الصُّورَتَيْن.", "Exercice 2a · repère les prénoms"]
+    ]
+  },
+  "A1.1-s5-l19": {
+    "exercise": ["a11-kb:16", "7-0", "7", [0.02, 0.98]],
+    "directions": [
+      "À l’exercice sept, lis d’abord le portrait dans le manuel et souligne trois verbes. Remplis ensuite ta propre fiche avec ton prénom, ta ville et ton métier. Transforme les trois réponses en trois phrases en allemand, puis relis-les à voix haute.",
+      "في التمرين السابع، اقرأ أولا البطاقة في الكتاب وحدّد ثلاثة أفعال. ثم املأ بطاقتك باسمك ومدينتك ومهنتك. حوّل الإجابات الثلاث إلى ثلاث جمل بالألمانية واقرأها بصوت عال.",
+      "Exercice 7 · écris ta fiche"
+    ]
+  },
+  "A1.1-s13-l10": {
+    "exercise": ["a11-kb:51", "6-1", "6", [0.02, 0.98]],
+    "directions": [
+      "À l’exercice six, regarde les plats proposés au milieu de la page. Compose ton menu avec une entrée et un plat. Puis compare deux choix à voix haute. Dis lequel tu manges volontiers et lequel tu préfères, en reprenant le modèle de la vidéo.",
+      "في التمرين السادس انظر إلى الأطباق المقترحة وسط الصفحة. كوّن قائمة فيها مقبّلات وطبق رئيسي. ثم قارن بين اختيارين بصوت عال. اذكر ما تأكله بسرور وما تفضّله أكثر، باستعمال نموذج الفيديو.",
+      "Exercice 6 · compose ton menu"
+    ]
+  },
+  "A1.2-s5-l10": {
+    "exercise": ["a12-kb:48", "4-0", "4", [0.02, 0.98]],
+    "directions": [
+      "À l’exercice quatre, lis le journal de Line au milieu de la page. Surligne les tâches que sa mère lui demande de faire, puis vérifie deux mots avec les images en haut. Fais ensuite une liste de trois tâches en allemand.",
+      "في التمرين الرابع اقرأ مذكّرات لينه وسط الصفحة. حدّد أعمال المنزل التي تطلب منها أمها القيام بها، وراجع كلمتين باستعمال الصور في أعلى الصفحة. ثم اكتب قائمة بثلاث مهمّات بالألمانية.",
+      "Exercice 4 · retrouve les tâches de Line"
+    ]
+  },
+  "A1.2-s7-l17": {
+    "exercise": ["a12-kb:53", "6-1", "6", [0.02, 0.98]],
+    "directions": [
+      "À l’exercice six, observe l’illustration du parc. Choisis deux situations. Pour la première, dis ce qui est permis ou interdit. Pour la seconde, formule une obligation. Place le verbe de l’action tout à la fin de ta phrase.",
+      "في التمرين السادس انظر إلى صورة الحديقة واختر موقفين. في الموقف الأول قل ما يسمح به أو ما يمنع. وفي الموقف الثاني قل ما يجب فعله. ضع فعل العمل في آخر كل جملة.",
+      "Exercice 6 · permis ou obligatoire ?"
+    ]
+  },
+  "A1.2-s9-l19": {
+    "exercise": ["a12-kb:70", "7-0", "7", [0.02, 0.98]],
+    "directions": [
+      "À l’exercice sept, choisis une fête en Allemagne, en Autriche ou en Suisse. Remplis trois lignes du questionnaire avec le lieu, la date et une tradition. Utilise ensuite tes trois réponses pour présenter la fête à voix haute en allemand.",
+      "في التمرين السابع اختر احتفالا في ألمانيا أو النمسا أو سويسرا. املأ ثلاثة أسطر من الاستبيان، واكتب المكان والتاريخ وعادة واحدة. ثم استعمل الإجابات الثلاث لتقديم الاحتفال شفهيا بالألمانية.",
+      "Exercice 7 · présente une fête"
+    ]
+  },
+  "A1.1-s1-l01": {
+    "segments": [
+      ["explain", "Maya", "Aujourd’hui, on apprend les sept premières lettres. Regarde la première page. Tu vas entendre une lettre. Ensuite, tu entendras un mot qui commence par cette lettre. Répète ce que tu entends.", "الْيَوْمَ نَبْدَأُ بِالْحُرُوفِ السَّبْعَةِ الْأُولَى. اُنْظُرْ إِلَى الصَّفْحَةِ الْأُولَى. سَتَسْمَعُ حَرْفًا. بَعْدَهُ سَتَسْمَعُ كَلِمَةً تَبْدَأُ بِذَلِكَ الْحَرْف. كَرِّرْ مَا تَسْمَعُهُ.", "A à G · le nom et un mot"],
+      ["pdf", "Lea", "Das deutsche Alphabet", "", "Titre dans le PDF"],
+      ["demo", "Maya", "Première écoute. Suis chaque lettre sur le PDF. Dans les exemples, la petite expression entre la lettre et le mot signifie « comme ». Après chaque exemple, redis le nom de la lettre et le mot surligné.", "في الاستماع الأول تتبّع الحرف في الصفحة. الكلمة الصغيرة بين الحرف والمثال تعني مثل. بعد كل مثال أعد اسم الحرف والكلمة الملوّنة في الصفحة.", "Écoute et répète chaque paire"],
+      ["listen", "Ben", "A wie Apfel.", "", "A · pomme"],
+      ["listen", "Lea", "B wie Ball.", "", "B · ballon"],
+      ["listen", "Ben", "C wie Cent.", "", "C · centime"],
+      ["listen", "Lea", "D wie Dino.", "", "D · dinosaure"],
+      ["listen", "Ben", "E wie Elefant.", "", "E · éléphant"],
+      ["listen", "Lea", "F wie Fisch.", "", "F · poisson"],
+      ["listen", "Ben", "G wie Garten.", "", "G · jardin"],
+      ["demo", "Maya", "Concentre-toi sur C et G. Écoute le tout début des deux noms de lettres. C commence par un son sec, proche de « ts ». G commence par le même son que dans le mot français « gare ». Prononce ces deux débuts sans te presser.", "ركّز على الحرف الثالث والحرف السابع. استمع إلى بداية اسم كلّ منهما. يبدأ الثالث بصوت قريب من تس، ويبدأ السابع بصوت گاف، كما في كلمة ڨار بالفرنسية. كرّر الصوتين دون استعجال.", "C / G · deux débuts différents"],
+      ["slow", "Lea", "C wie Cent.", "", "C · centime"],
+      ["slow", "Ben", "G wie Garten.", "", "G · jardin"],
+      ["practice", "Maya", "À toi. Quel est le nom de la lettre qui se trouve avant « Fisch » sur la page ? Donne la lettre, puis le mot. Ensuite, essaie de dire les lettres de A à G en les suivant du doigt, comme si tu les épelais pour quelqu’un.", "الآن دورك. ما اسم الحرف الموجود قبل كلمة السمك في الصفحة؟ قُل الحرف ثمّ الكلمة. بعد ذلك قُل الحروف السبعة بالترتيب وأشر إليها في الصفحة كأنك تتهجّاها لشخص آخر.", "Retrouve la lettre avant Fisch", 10],
+      ["slow", "Ben", "F wie Fisch.", "", "Correction · F"],
+      ["exercise", "Maya", "Passe à l’exercice oral du chapitre. Écoute le modèle avant d’enregistrer ta voix. Si un son est difficile, réécoute la lettre seule et recommence par le début du mot. Ensuite, refais l’alphabet jusqu’à G sans lire la colonne d’aide.", "افتح التمرين الشفهي لهذا الدرس. استمع إلى النموذج قبل تسجيل صوتك. إذا وجدت صوتا صعبا فأعد سماع الحرف وحده، ثم ابدأ الكلمة من جديد. بعد ذلك قل الحروف السبعة دون قراءة عمود المساعدة.", "Exercice oral · épelle A à G"]
+    ]
+  }
+}
